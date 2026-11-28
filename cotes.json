@@ -1,551 +1,39 @@
 {
- "mis_a_jour_utc": "2026-11-27T15:34:45Z",
+ "mis_a_jour_utc": "2026-11-28T14:30:54Z",
  "horizon_heures": 36,
- "requetes_restantes_ce_mois": "183",
+ "requetes_restantes_ce_mois": "172",
  "erreurs": [],
  "matchs": [
-  {
-   "competition": "Super Lig",
-   "match": "Alanyaspor vs Torku Konyaspor",
-   "debut_utc": "2026-11-27T17:00:00Z",
-   "cotes": {
-    "Unibet": {
-     "Alanyaspor": 2.45,
-     "Torku Konyaspor": 2.25,
-     "Draw": 2.8
-    },
-    "Betclic": {
-     "Alanyaspor": 2.58,
-     "Torku Konyaspor": 2.5,
-     "Draw": 3.02
-    },
-    "Winamax": {
-     "Alanyaspor": 2.55,
-     "Torku Konyaspor": 2.5,
-     "Draw": 3.05
-    },
-    "Pinnacle": {
-     "Alanyaspor": 2.83,
-     "Torku Konyaspor": 2.84,
-     "Draw": 3.08
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Alanyaspor": 34.3,
-    "Torku Konyaspor": 34.2,
-    "Draw": 31.5
-   }
-  },
-  {
-   "competition": "Super Lig",
-   "match": "Çaykur Rizespor vs Kasimpasa SK",
-   "debut_utc": "2026-11-27T17:00:00Z",
-   "cotes": {
-    "Unibet": {
-     "Kasimpasa SK": 3.25,
-     "Çaykur Rizespor": 1.67,
-     "Draw": 3.25
-    },
-    "Betclic": {
-     "Kasimpasa SK": 3.53,
-     "Çaykur Rizespor": 1.81,
-     "Draw": 3.53
-    },
-    "Winamax": {
-     "Kasimpasa SK": 3.45,
-     "Çaykur Rizespor": 1.82,
-     "Draw": 3.6
-    },
-    "Pinnacle": {
-     "Kasimpasa SK": 3.84,
-     "Çaykur Rizespor": 1.93,
-     "Draw": 3.91
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Kasimpasa SK": 25.2,
-    "Çaykur Rizespor": 50.1,
-    "Draw": 24.7
-   }
-  },
-  {
-   "competition": "Eredivisie",
-   "match": "Groningen vs Willem II",
-   "debut_utc": "2026-11-27T19:00:00Z",
-   "cotes": {
-    "Betclic": {
-     "Groningen": 1.19,
-     "Willem II": 9.25,
-     "Draw": 5.75
-    },
-    "Unibet": {
-     "Groningen": 1.14,
-     "Willem II": 7.6,
-     "Draw": 4.9
-    },
-    "Winamax": {
-     "Groningen": 1.19,
-     "Willem II": 7.75,
-     "Draw": 5.6
-    },
-    "Pinnacle": {
-     "Groningen": 1.29,
-     "Willem II": 9.29,
-     "Draw": 6.48
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Groningen": 74.7,
-    "Willem II": 10.4,
-    "Draw": 14.9
-   }
-  },
-  {
-   "competition": "Bundesliga",
-   "match": "Werder Bremen vs Borussia Monchengladbach",
-   "debut_utc": "2026-11-27T19:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Borussia Monchengladbach": 4.7,
-     "Werder Bremen": 1.69,
-     "Draw": 4.4
-    },
-    "Winamax": {
-     "Borussia Monchengladbach": 4.0,
-     "Werder Bremen": 1.6,
-     "Draw": 4.1
-    },
-    "Unibet": {
-     "Borussia Monchengladbach": 4.2,
-     "Werder Bremen": 1.56,
-     "Draw": 4.0
-    },
-    "Betclic": {
-     "Borussia Monchengladbach": 4.3,
-     "Werder Bremen": 1.62,
-     "Draw": 4.3
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Borussia Monchengladbach": 20.6,
-    "Werder Bremen": 57.4,
-    "Draw": 22.0
-   }
-  },
-  {
-   "competition": "Ligue 1",
-   "match": "Brest vs Paris FC",
-   "debut_utc": "2026-11-27T19:45:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Brest": 3.67,
-     "Paris FC": 2.16,
-     "Draw": 3.45
-    },
-    "Winamax": {
-     "Brest": 3.25,
-     "Paris FC": 1.98,
-     "Draw": 3.3
-    },
-    "Unibet": {
-     "Brest": 3.45,
-     "Paris FC": 1.98,
-     "Draw": 3.4
-    },
-    "Betclic": {
-     "Brest": 3.42,
-     "Paris FC": 2.02,
-     "Draw": 3.4
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Brest": 26.6,
-    "Paris FC": 45.2,
-    "Draw": 28.3
-   }
-  },
-  {
-   "competition": "Serie A",
-   "match": "Venezia vs Bologna",
-   "debut_utc": "2026-11-27T19:45:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Bologna": 2.48,
-     "Venezia": 3.2,
-     "Draw": 3.24
-    },
-    "Winamax": {
-     "Bologna": 2.3,
-     "Venezia": 2.75,
-     "Draw": 3.1
-    },
-    "Unibet": {
-     "Bologna": 2.15,
-     "Venezia": 2.9,
-     "Draw": 3.1
-    },
-    "Betclic": {
-     "Bologna": 2.37,
-     "Venezia": 2.93,
-     "Draw": 3.17
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Bologna": 39.4,
-    "Venezia": 30.5,
-    "Draw": 30.1
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Nottingham Forest vs Chelsea",
-   "debut_utc": "2026-11-27T20:00:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Chelsea": 3.09,
-     "Nottingham Forest": 2.45,
-     "Draw": 3.42
-    },
-    "Winamax": {
-     "Chelsea": 2.7,
-     "Nottingham Forest": 2.25,
-     "Draw": 3.25
-    },
-    "Unibet": {
-     "Chelsea": 2.65,
-     "Nottingham Forest": 2.35,
-     "Draw": 3.5
-    },
-    "Betclic": {
-     "Chelsea": 2.77,
-     "Nottingham Forest": 2.28,
-     "Draw": 3.55
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Chelsea": 31.6,
-    "Nottingham Forest": 39.9,
-    "Draw": 28.5
-   }
-  },
-  {
-   "competition": "LaLiga",
-   "match": "Levante vs Real Racing Club de Santander",
-   "debut_utc": "2026-11-27T20:00:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Levante": 2.0,
-     "Real Racing Club de Santander": 3.57,
-     "Draw": 4.09
-    },
-    "Unibet": {
-     "Levante": 1.83,
-     "Real Racing Club de Santander": 3.2,
-     "Draw": 3.7
-    },
-    "Winamax": {
-     "Levante": 1.86,
-     "Real Racing Club de Santander": 3.15,
-     "Draw": 3.9
-    },
-    "Betclic": {
-     "Levante": 1.88,
-     "Real Racing Club de Santander": 3.35,
-     "Draw": 3.98
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Levante": 48.8,
-    "Real Racing Club de Santander": 27.3,
-    "Draw": 23.9
-   }
-  },
-  {
-   "competition": "Liga Portugal",
-   "match": "CS Maritimo vs Nacional",
-   "debut_utc": "2026-11-27T20:15:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "CS Maritimo": 2.19,
-     "Nacional": 3.81,
-     "Draw": 3.2
-    },
-    "Betclic": {
-     "CS Maritimo": 2.05,
-     "Nacional": 3.48,
-     "Draw": 3.15
-    },
-    "Unibet": {
-     "CS Maritimo": 1.98,
-     "Nacional": 3.4,
-     "Draw": 3.0
-    },
-    "Winamax": {
-     "CS Maritimo": 2.0,
-     "Nacional": 3.15,
-     "Draw": 3.0
-    }
-   },
-   "proba_pinnacle_pct": {
-    "CS Maritimo": 44.3,
-    "Nacional": 25.4,
-    "Draw": 30.3
-   }
-  },
-  {
-   "competition": "LaLiga",
-   "match": "Real Betis vs Rayo Vallecano",
-   "debut_utc": "2026-11-28T13:00:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Rayo Vallecano": 5.28,
-     "Real Betis": 1.62,
-     "Draw": 4.38
-    },
-    "Unibet": {
-     "Rayo Vallecano": 4.8,
-     "Real Betis": 1.48,
-     "Draw": 4.1
-    },
-    "Winamax": {
-     "Rayo Vallecano": 4.5,
-     "Real Betis": 1.52,
-     "Draw": 4.1
-    },
-    "Betclic": {
-     "Rayo Vallecano": 4.95,
-     "Real Betis": 1.53,
-     "Draw": 4.25
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Rayo Vallecano": 18.3,
-    "Real Betis": 59.6,
-    "Draw": 22.1
-   }
-  },
-  {
-   "competition": "Super Lig",
-   "match": "Samsunspor vs Genclerbirligi SK",
-   "debut_utc": "2026-11-28T13:00:00Z",
-   "cotes": {
-    "Winamax": {
-     "Genclerbirligi SK": 3.4,
-     "Samsunspor": 1.74,
-     "Draw": 3.25
-    },
-    "Unibet": {
-     "Genclerbirligi SK": 3.45,
-     "Samsunspor": 1.66,
-     "Draw": 3.15
-    },
-    "Betclic": {
-     "Genclerbirligi SK": 3.73,
-     "Samsunspor": 1.76,
-     "Draw": 3.4
-    },
-    "Pinnacle": {
-     "Genclerbirligi SK": 4.19,
-     "Samsunspor": 1.88,
-     "Draw": 3.73
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Genclerbirligi SK": 23.0,
-    "Samsunspor": 51.2,
-    "Draw": 25.8
-   }
-  },
-  {
-   "competition": "Serie A",
-   "match": "Frosinone vs Parma",
-   "debut_utc": "2026-11-28T14:00:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Frosinone": 1.51,
-     "Parma": 5.63,
-     "Draw": 5.16
-    },
-    "Winamax": {
-     "Frosinone": 1.43,
-     "Parma": 4.9,
-     "Draw": 4.7
-    },
-    "Unibet": {
-     "Frosinone": 1.38,
-     "Parma": 5.2,
-     "Draw": 4.7
-    },
-    "Betclic": {
-     "Frosinone": 1.44,
-     "Parma": 5.4,
-     "Draw": 4.8
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Frosinone": 64.1,
-    "Parma": 17.2,
-    "Draw": 18.7
-   }
-  },
-  {
-   "competition": "Bundesliga",
-   "match": "1. FC Köln vs Elversberg",
-   "debut_utc": "2026-11-28T14:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "1. FC Köln": 2.01,
-     "Elversberg": 3.61,
-     "Draw": 3.89
-    },
-    "Winamax": {
-     "1. FC Köln": 1.9,
-     "Elversberg": 3.15,
-     "Draw": 3.6
-    },
-    "Unibet": {
-     "1. FC Köln": 1.84,
-     "Elversberg": 3.3,
-     "Draw": 3.6
-    },
-    "Betclic": {
-     "1. FC Köln": 1.93,
-     "Elversberg": 3.35,
-     "Draw": 3.65
-    }
-   },
-   "proba_pinnacle_pct": {
-    "1. FC Köln": 48.2,
-    "Elversberg": 26.9,
-    "Draw": 24.9
-   }
-  },
-  {
-   "competition": "Bundesliga",
-   "match": "Hamburger SV vs Bayern Munich",
-   "debut_utc": "2026-11-28T14:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Bayern Munich": 1.26,
-     "Hamburger SV": 9.46,
-     "Draw": 7.0
-    },
-    "Winamax": {
-     "Bayern Munich": 1.2,
-     "Hamburger SV": 7.75,
-     "Draw": 6.25
-    },
-    "Unibet": {
-     "Bayern Munich": 1.17,
-     "Hamburger SV": 7.8,
-     "Draw": 6.8
-    },
-    "Betclic": {
-     "Bayern Munich": 1.24,
-     "Hamburger SV": 8.25,
-     "Draw": 6.1
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Bayern Munich": 76.2,
-    "Hamburger SV": 10.1,
-    "Draw": 13.7
-   }
-  },
-  {
-   "competition": "Bundesliga",
-   "match": "SC Paderborn vs FC Schalke 04",
-   "debut_utc": "2026-11-28T14:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "FC Schalke 04": 2.77,
-     "SC Paderborn": 2.62,
-     "Draw": 3.49
-    },
-    "Winamax": {
-     "FC Schalke 04": 2.5,
-     "SC Paderborn": 2.4,
-     "Draw": 3.3
-    },
-    "Unibet": {
-     "FC Schalke 04": 2.55,
-     "SC Paderborn": 2.35,
-     "Draw": 3.2
-    },
-    "Betclic": {
-     "FC Schalke 04": 2.62,
-     "SC Paderborn": 2.45,
-     "Draw": 3.33
-    }
-   },
-   "proba_pinnacle_pct": {
-    "FC Schalke 04": 35.1,
-    "SC Paderborn": 37.1,
-    "Draw": 27.8
-   }
-  },
-  {
-   "competition": "Bundesliga",
-   "match": "FSV Mainz 05 vs Union Berlin",
-   "debut_utc": "2026-11-28T14:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "FSV Mainz 05": 1.48,
-     "Union Berlin": 6.44,
-     "Draw": 4.89
-    },
-    "Winamax": {
-     "FSV Mainz 05": 1.42,
-     "Union Berlin": 5.2,
-     "Draw": 4.5
-    },
-    "Unibet": {
-     "FSV Mainz 05": 1.4,
-     "Union Berlin": 5.4,
-     "Draw": 4.3
-    },
-    "Betclic": {
-     "FSV Mainz 05": 1.43,
-     "Union Berlin": 5.75,
-     "Draw": 4.55
-    }
-   },
-   "proba_pinnacle_pct": {
-    "FSV Mainz 05": 65.3,
-    "Union Berlin": 15.0,
-    "Draw": 19.7
-   }
-  },
   {
    "competition": "Premier League",
    "match": "Manchester United vs Brentford",
    "debut_utc": "2026-11-28T15:00:00Z",
    "cotes": {
     "Pinnacle": {
-     "Brentford": 3.09,
-     "Manchester United": 2.26,
-     "Draw": 3.79
+     "Brentford": 2.98,
+     "Manchester United": 2.35,
+     "Draw": 3.78
     },
     "Winamax": {
-     "Brentford": 2.85,
-     "Manchester United": 2.05,
+     "Brentford": 2.7,
+     "Manchester United": 2.1,
      "Draw": 3.6
     },
     "Unibet": {
-     "Brentford": 2.9,
-     "Manchester United": 1.98,
-     "Draw": 3.5
+     "Brentford": 2.75,
+     "Manchester United": 2.05,
+     "Draw": 3.6
     },
     "Betclic": {
-     "Brentford": 3.0,
-     "Manchester United": 2.08,
-     "Draw": 3.63
+     "Brentford": 2.83,
+     "Manchester United": 2.2,
+     "Draw": 3.65
     }
    },
    "proba_pinnacle_pct": {
-    "Brentford": 31.4,
-    "Manchester United": 43.0,
-    "Draw": 25.6
+    "Brentford": 32.7,
+    "Manchester United": 41.5,
+    "Draw": 25.8
    }
   },
   {
@@ -554,30 +42,30 @@
    "debut_utc": "2026-11-28T15:00:00Z",
    "cotes": {
     "Pinnacle": {
-     "Coventry City": 6.46,
-     "Leeds United": 1.51,
-     "Draw": 4.63
+     "Coventry City": 7.35,
+     "Leeds United": 1.49,
+     "Draw": 4.5
     },
     "Winamax": {
-     "Coventry City": 5.5,
-     "Leeds United": 1.42,
-     "Draw": 4.4
+     "Coventry City": 5.9,
+     "Leeds United": 1.41,
+     "Draw": 4.2
     },
     "Unibet": {
      "Coventry City": 5.8,
-     "Leeds United": 1.37,
-     "Draw": 4.4
+     "Leeds United": 1.36,
+     "Draw": 4.5
     },
     "Betclic": {
-     "Coventry City": 6.0,
+     "Coventry City": 6.25,
      "Leeds United": 1.43,
-     "Draw": 4.5
+     "Draw": 4.55
     }
    },
    "proba_pinnacle_pct": {
-    "Coventry City": 15.0,
-    "Leeds United": 64.1,
-    "Draw": 20.9
+    "Coventry City": 13.2,
+    "Leeds United": 65.2,
+    "Draw": 21.6
    }
   },
   {
@@ -586,30 +74,30 @@
    "debut_utc": "2026-11-28T15:15:00Z",
    "cotes": {
     "Pinnacle": {
-     "Athletic Bilbao": 1.74,
-     "Málaga": 4.92,
-     "Draw": 3.91
+     "Athletic Bilbao": 1.77,
+     "Málaga": 4.85,
+     "Draw": 3.86
     },
     "Unibet": {
-     "Athletic Bilbao": 1.62,
-     "Málaga": 4.3,
-     "Draw": 3.6
+     "Athletic Bilbao": 1.61,
+     "Málaga": 4.4,
+     "Draw": 3.5
     },
     "Winamax": {
-     "Athletic Bilbao": 1.66,
-     "Málaga": 4.1,
-     "Draw": 3.65
+     "Athletic Bilbao": 1.62,
+     "Málaga": 4.3,
+     "Draw": 3.7
     },
     "Betclic": {
-     "Athletic Bilbao": 1.67,
-     "Málaga": 4.5,
-     "Draw": 3.73
+     "Athletic Bilbao": 1.64,
+     "Málaga": 4.8,
+     "Draw": 3.8
     }
    },
    "proba_pinnacle_pct": {
-    "Athletic Bilbao": 55.6,
-    "Málaga": 19.7,
-    "Draw": 24.7
+    "Athletic Bilbao": 54.8,
+    "Málaga": 20.0,
+    "Draw": 25.1
    }
   },
   {
@@ -619,29 +107,29 @@
    "cotes": {
     "Pinnacle": {
      "Arouca": 1.68,
-     "Rio Ave FC": 5.15,
-     "Draw": 3.83
+     "Rio Ave FC": 5.24,
+     "Draw": 4.0
     },
     "Unibet": {
-     "Arouca": 1.57,
+     "Arouca": 1.56,
      "Rio Ave FC": 4.6,
      "Draw": 3.6
     },
     "Winamax": {
-     "Arouca": 1.58,
-     "Rio Ave FC": 4.3,
-     "Draw": 3.6
+     "Arouca": 1.54,
+     "Rio Ave FC": 4.5,
+     "Draw": 3.75
     },
     "Betclic": {
-     "Arouca": 1.61,
-     "Rio Ave FC": 4.75,
-     "Draw": 3.7
+     "Arouca": 1.57,
+     "Rio Ave FC": 5.0,
+     "Draw": 3.93
     }
    },
    "proba_pinnacle_pct": {
-    "Arouca": 56.7,
-    "Rio Ave FC": 18.5,
-    "Draw": 24.9
+    "Arouca": 57.5,
+    "Rio Ave FC": 18.4,
+    "Draw": 24.1
    }
   },
   {
@@ -650,30 +138,30 @@
    "debut_utc": "2026-11-28T15:30:00Z",
    "cotes": {
     "Pinnacle": {
-     "Moreirense FC": 3.13,
-     "Santa Clara": 2.52,
-     "Draw": 3.03
+     "Moreirense FC": 2.68,
+     "Santa Clara": 3.05,
+     "Draw": 3.04
     },
     "Unibet": {
-     "Moreirense FC": 3.1,
-     "Santa Clara": 2.1,
-     "Draw": 3.1
+     "Moreirense FC": 2.55,
+     "Santa Clara": 2.45,
+     "Draw": 3.0
     },
     "Winamax": {
-     "Moreirense FC": 2.85,
-     "Santa Clara": 2.2,
+     "Moreirense FC": 2.35,
+     "Santa Clara": 2.65,
      "Draw": 2.95
     },
     "Betclic": {
-     "Moreirense FC": 3.15,
-     "Santa Clara": 2.15,
-     "Draw": 3.15
+     "Moreirense FC": 2.63,
+     "Santa Clara": 2.67,
+     "Draw": 2.97
     }
    },
    "proba_pinnacle_pct": {
-    "Moreirense FC": 30.5,
-    "Santa Clara": 37.9,
-    "Draw": 31.5
+    "Moreirense FC": 36.2,
+    "Santa Clara": 31.8,
+    "Draw": 31.9
    }
   },
   {
@@ -682,30 +170,30 @@
    "debut_utc": "2026-11-28T15:30:00Z",
    "cotes": {
     "Unibet": {
-     "Excelsior": 1.76,
-     "SC Telstar": 3.1,
-     "Draw": 3.15
+     "Excelsior": 1.92,
+     "SC Telstar": 2.8,
+     "Draw": 3.05
     },
     "Winamax": {
-     "Excelsior": 1.88,
-     "SC Telstar": 3.15,
-     "Draw": 3.35
+     "Excelsior": 2.05,
+     "SC Telstar": 2.85,
+     "Draw": 3.25
     },
     "Betclic": {
-     "Excelsior": 1.88,
-     "SC Telstar": 3.4,
-     "Draw": 3.42
+     "Excelsior": 2.07,
+     "SC Telstar": 3.0,
+     "Draw": 3.28
     },
     "Pinnacle": {
-     "Excelsior": 2.04,
-     "SC Telstar": 3.56,
-     "Draw": 3.61
+     "Excelsior": 2.27,
+     "SC Telstar": 3.25,
+     "Draw": 3.54
     }
    },
    "proba_pinnacle_pct": {
-    "Excelsior": 46.8,
-    "SC Telstar": 26.8,
-    "Draw": 26.4
+    "Excelsior": 42.7,
+    "SC Telstar": 29.9,
+    "Draw": 27.4
    }
   },
   {
@@ -714,30 +202,30 @@
    "debut_utc": "2026-11-28T16:00:00Z",
    "cotes": {
     "Betclic": {
-     "Amed SK": 1.89,
-     "Gazişehir Gaziantep": 3.22,
-     "Draw": 3.43
+     "Amed SK": 2.12,
+     "Gazişehir Gaziantep": 2.97,
+     "Draw": 3.22
     },
     "Unibet": {
-     "Amed SK": 1.78,
-     "Gazişehir Gaziantep": 3.0,
-     "Draw": 3.2
+     "Amed SK": 1.94,
+     "Gazişehir Gaziantep": 2.75,
+     "Draw": 3.0
     },
     "Winamax": {
-     "Amed SK": 1.86,
-     "Gazişehir Gaziantep": 2.95,
+     "Amed SK": 2.1,
+     "Gazişehir Gaziantep": 2.9,
      "Draw": 3.3
     },
     "Pinnacle": {
-     "Amed SK": 2.03,
-     "Gazişehir Gaziantep": 3.4,
-     "Draw": 3.83
+     "Amed SK": 2.27,
+     "Gazişehir Gaziantep": 3.28,
+     "Draw": 3.5
     }
    },
    "proba_pinnacle_pct": {
-    "Amed SK": 47.0,
-    "Gazişehir Gaziantep": 28.1,
-    "Draw": 24.9
+    "Amed SK": 42.7,
+    "Gazişehir Gaziantep": 29.6,
+    "Draw": 27.7
    }
   },
   {
@@ -746,14 +234,14 @@
    "debut_utc": "2026-11-28T16:15:00Z",
    "cotes": {
     "Pinnacle": {
-     "Angers": 4.99,
-     "RC Lens": 1.69,
-     "Draw": 4.11
+     "Angers": 4.93,
+     "RC Lens": 1.71,
+     "Draw": 4.09
     },
     "Winamax": {
-     "Angers": 4.1,
+     "Angers": 4.3,
      "RC Lens": 1.6,
-     "Draw": 3.95
+     "Draw": 3.8
     },
     "Unibet": {
      "Angers": 4.4,
@@ -761,15 +249,15 @@
      "Draw": 3.8
     },
     "Betclic": {
-     "Angers": 4.45,
+     "Angers": 4.55,
      "RC Lens": 1.65,
-     "Draw": 3.85
+     "Draw": 3.93
     }
    },
    "proba_pinnacle_pct": {
-    "Angers": 19.4,
-    "RC Lens": 57.1,
-    "Draw": 23.5
+    "Angers": 19.7,
+    "RC Lens": 56.7,
+    "Draw": 23.7
    }
   },
   {
@@ -778,30 +266,30 @@
    "debut_utc": "2026-11-28T17:00:00Z",
    "cotes": {
     "Pinnacle": {
-     "Lazio": 2.21,
-     "Torino": 3.45,
-     "Draw": 3.47
+     "Lazio": 2.24,
+     "Torino": 3.4,
+     "Draw": 3.5
     },
     "Winamax": {
-     "Lazio": 2.0,
-     "Torino": 3.15,
-     "Draw": 3.35
-    },
-    "Unibet": {
-     "Lazio": 1.96,
-     "Torino": 3.2,
+     "Lazio": 2.05,
+     "Torino": 3.05,
      "Draw": 3.3
     },
+    "Unibet": {
+     "Lazio": 1.98,
+     "Torino": 3.2,
+     "Draw": 3.2
+    },
     "Betclic": {
-     "Lazio": 2.03,
-     "Torino": 3.3,
-     "Draw": 3.38
+     "Lazio": 2.05,
+     "Torino": 3.33,
+     "Draw": 3.42
     }
    },
    "proba_pinnacle_pct": {
-    "Lazio": 43.9,
-    "Torino": 28.1,
-    "Draw": 28.0
+    "Lazio": 43.5,
+    "Torino": 28.7,
+    "Draw": 27.8
    }
   },
   {
@@ -810,30 +298,30 @@
    "debut_utc": "2026-11-28T17:30:00Z",
    "cotes": {
     "Pinnacle": {
-     "Aston Villa": 2.02,
-     "Ipswich Town": 3.62,
+     "Aston Villa": 2.09,
+     "Ipswich Town": 3.48,
      "Draw": 3.85
     },
     "Winamax": {
-     "Aston Villa": 1.9,
+     "Aston Villa": 1.92,
      "Ipswich Town": 3.15,
-     "Draw": 3.65
+     "Draw": 3.55
     },
     "Unibet": {
-     "Aston Villa": 1.85,
+     "Aston Villa": 1.9,
      "Ipswich Town": 3.2,
-     "Draw": 3.6
+     "Draw": 3.5
     },
     "Betclic": {
-     "Aston Villa": 1.9,
-     "Ipswich Town": 3.38,
-     "Draw": 3.73
+     "Aston Villa": 1.98,
+     "Ipswich Town": 3.32,
+     "Draw": 3.65
     }
    },
    "proba_pinnacle_pct": {
-    "Aston Villa": 48.0,
-    "Ipswich Town": 26.8,
-    "Draw": 25.2
+    "Aston Villa": 46.7,
+    "Ipswich Town": 28.0,
+    "Draw": 25.3
    }
   },
   {
@@ -842,30 +330,30 @@
    "debut_utc": "2026-11-28T17:30:00Z",
    "cotes": {
     "Pinnacle": {
-     "Eintracht Frankfurt": 3.65,
-     "VfB Stuttgart": 1.84,
-     "Draw": 4.67
+     "Eintracht Frankfurt": 3.86,
+     "VfB Stuttgart": 1.82,
+     "Draw": 4.5
     },
     "Winamax": {
-     "Eintracht Frankfurt": 3.25,
-     "VfB Stuttgart": 1.74,
-     "Draw": 4.2
+     "Eintracht Frankfurt": 3.35,
+     "VfB Stuttgart": 1.7,
+     "Draw": 4.3
     },
     "Unibet": {
-     "Eintracht Frankfurt": 3.3,
-     "VfB Stuttgart": 1.72,
-     "Draw": 4.1
+     "Eintracht Frankfurt": 3.5,
+     "VfB Stuttgart": 1.65,
+     "Draw": 4.2
     },
     "Betclic": {
-     "Eintracht Frankfurt": 3.5,
-     "VfB Stuttgart": 1.75,
-     "Draw": 4.3
+     "Eintracht Frankfurt": 3.7,
+     "VfB Stuttgart": 1.72,
+     "Draw": 4.4
     }
    },
    "proba_pinnacle_pct": {
-    "Eintracht Frankfurt": 26.6,
-    "VfB Stuttgart": 52.7,
-    "Draw": 20.8
+    "Eintracht Frankfurt": 25.1,
+    "VfB Stuttgart": 53.3,
+    "Draw": 21.6
    }
   },
   {
@@ -874,25 +362,25 @@
    "debut_utc": "2026-11-28T17:30:00Z",
    "cotes": {
     "Pinnacle": {
-     "Atlético Madrid": 1.49,
-     "Elche CF": 6.49,
-     "Draw": 4.81
+     "Atlético Madrid": 1.52,
+     "Elche CF": 6.56,
+     "Draw": 4.53
     },
     "Winamax": {
      "Atlético Madrid": 1.42,
-     "Elche CF": 5.4,
-     "Draw": 4.4
+     "Elche CF": 5.6,
+     "Draw": 4.3
     },
     "Betclic": {
      "Atlético Madrid": 1.43,
-     "Elche CF": 5.75,
-     "Draw": 4.6
+     "Elche CF": 6.5,
+     "Draw": 4.45
     }
    },
    "proba_pinnacle_pct": {
-    "Atlético Madrid": 65.0,
-    "Elche CF": 14.9,
-    "Draw": 20.1
+    "Atlético Madrid": 63.8,
+    "Elche CF": 14.8,
+    "Draw": 21.4
    }
   },
   {
@@ -902,29 +390,29 @@
    "cotes": {
     "Betclic": {
      "Go Ahead Eagles": 8.5,
-     "PSV Eindhoven": 1.17,
-     "Draw": 6.6
+     "PSV Eindhoven": 1.18,
+     "Draw": 6.4
     },
     "Winamax": {
-     "Go Ahead Eagles": 7.25,
-     "PSV Eindhoven": 1.17,
-     "Draw": 6.25
+     "Go Ahead Eagles": 8.5,
+     "PSV Eindhoven": 1.15,
+     "Draw": 7.25
     },
     "Unibet": {
      "Go Ahead Eagles": 7.1,
      "PSV Eindhoven": 1.13,
-     "Draw": 5.5
+     "Draw": 5.3
     },
     "Pinnacle": {
-     "Go Ahead Eagles": 9.32,
-     "PSV Eindhoven": 1.22,
-     "Draw": 7.52
+     "Go Ahead Eagles": 10.67,
+     "PSV Eindhoven": 1.21,
+     "Draw": 8.26
     }
    },
    "proba_pinnacle_pct": {
-    "Go Ahead Eagles": 10.1,
-    "PSV Eindhoven": 77.3,
-    "Draw": 12.5
+    "Go Ahead Eagles": 9.0,
+    "PSV Eindhoven": 79.4,
+    "Draw": 11.6
    }
   },
   {
@@ -933,30 +421,30 @@
    "debut_utc": "2026-11-28T18:00:00Z",
    "cotes": {
     "Pinnacle": {
-     "Académico de Viseu": 2.63,
-     "Alverca": 2.9,
-     "Draw": 3.12
+     "Académico de Viseu": 2.77,
+     "Alverca": 2.85,
+     "Draw": 3.14
     },
     "Unibet": {
-     "Académico de Viseu": 2.35,
-     "Alverca": 2.7,
+     "Académico de Viseu": 2.45,
+     "Alverca": 2.55,
      "Draw": 3.0
     },
     "Winamax": {
-     "Académico de Viseu": 2.3,
-     "Alverca": 2.6,
-     "Draw": 3.1
+     "Académico de Viseu": 2.45,
+     "Alverca": 2.45,
+     "Draw": 3.05
     },
     "Betclic": {
-     "Académico de Viseu": 2.38,
-     "Alverca": 2.77,
-     "Draw": 3.15
+     "Académico de Viseu": 2.52,
+     "Alverca": 2.72,
+     "Draw": 3.08
     }
    },
    "proba_pinnacle_pct": {
-    "Académico de Viseu": 36.4,
-    "Alverca": 33.0,
-    "Draw": 30.7
+    "Académico de Viseu": 35.0,
+    "Alverca": 34.1,
+    "Draw": 30.9
    }
   },
   {
@@ -965,30 +453,30 @@
    "debut_utc": "2026-11-28T19:45:00Z",
    "cotes": {
     "Pinnacle": {
-     "Le Havre": 3.32,
+     "Le Havre": 3.37,
      "Strasbourg": 2.24,
      "Draw": 3.53
     },
     "Winamax": {
-     "Le Havre": 2.85,
-     "Strasbourg": 2.1,
-     "Draw": 3.4
-    },
-    "Unibet": {
-     "Le Havre": 2.95,
+     "Le Havre": 3.05,
      "Strasbourg": 2.05,
      "Draw": 3.3
     },
+    "Unibet": {
+     "Le Havre": 3.1,
+     "Strasbourg": 2.0,
+     "Draw": 3.3
+    },
     "Betclic": {
-     "Le Havre": 3.03,
-     "Strasbourg": 2.15,
+     "Le Havre": 3.15,
+     "Strasbourg": 2.13,
      "Draw": 3.4
     }
    },
    "proba_pinnacle_pct": {
-    "Le Havre": 29.2,
-    "Strasbourg": 43.3,
-    "Draw": 27.5
+    "Le Havre": 28.9,
+    "Strasbourg": 43.5,
+    "Draw": 27.6
    }
   },
   {
@@ -997,30 +485,30 @@
    "debut_utc": "2026-11-28T19:45:00Z",
    "cotes": {
     "Pinnacle": {
-     "Le Mans FC": 3.84,
-     "Lille": 2.11,
-     "Draw": 3.36
+     "Le Mans FC": 4.11,
+     "Lille": 1.96,
+     "Draw": 3.65
     },
     "Winamax": {
-     "Le Mans FC": 3.35,
-     "Lille": 1.96,
-     "Draw": 3.2
+     "Le Mans FC": 3.65,
+     "Lille": 1.84,
+     "Draw": 3.45
     },
     "Unibet": {
-     "Le Mans FC": 3.5,
-     "Lille": 1.88,
-     "Draw": 3.2
+     "Le Mans FC": 3.6,
+     "Lille": 1.83,
+     "Draw": 3.3
     },
     "Betclic": {
-     "Le Mans FC": 3.5,
-     "Lille": 2.0,
-     "Draw": 3.27
+     "Le Mans FC": 3.8,
+     "Lille": 1.9,
+     "Draw": 3.45
     }
    },
    "proba_pinnacle_pct": {
-    "Le Mans FC": 25.2,
-    "Lille": 45.9,
-    "Draw": 28.8
+    "Le Mans FC": 23.7,
+    "Lille": 49.7,
+    "Draw": 26.7
    }
   },
   {
@@ -1029,29 +517,29 @@
    "debut_utc": "2026-11-28T19:45:00Z",
    "cotes": {
     "Pinnacle": {
-     "Lorient": 12.48,
+     "Lorient": 13.84,
      "Paris Saint Germain": 1.2,
-     "Draw": 7.91
+     "Draw": 7.96
     },
     "Winamax": {
-     "Lorient": 10.0,
-     "Paris Saint Germain": 1.15,
+     "Lorient": 11.5,
+     "Paris Saint Germain": 1.14,
      "Draw": 7.5
     },
     "Unibet": {
-     "Lorient": 12.0,
+     "Lorient": 13.0,
      "Paris Saint Germain": 1.13,
      "Draw": 7.5
     },
     "Betclic": {
-     "Lorient": 12.0,
-     "Paris Saint Germain": 1.16,
-     "Draw": 6.9
+     "Lorient": 13.0,
+     "Paris Saint Germain": 1.15,
+     "Draw": 7.5
     }
    },
    "proba_pinnacle_pct": {
-    "Lorient": 7.7,
-    "Paris Saint Germain": 80.1,
+    "Lorient": 7.0,
+    "Paris Saint Germain": 80.8,
     "Draw": 12.2
    }
   },
@@ -1061,30 +549,30 @@
    "debut_utc": "2026-11-28T19:45:00Z",
    "cotes": {
     "Pinnacle": {
-     "Nice": 1.7,
-     "Troyes": 5.16,
-     "Draw": 3.95
-    },
-    "Winamax": {
-     "Nice": 1.58,
-     "Troyes": 4.3,
+     "Nice": 1.77,
+     "Troyes": 4.8,
      "Draw": 3.9
     },
+    "Winamax": {
+     "Nice": 1.64,
+     "Troyes": 4.2,
+     "Draw": 3.65
+    },
     "Unibet": {
-     "Nice": 1.57,
+     "Nice": 1.58,
      "Troyes": 4.4,
-     "Draw": 3.8
+     "Draw": 3.7
     },
     "Betclic": {
-     "Nice": 1.62,
-     "Troyes": 4.55,
-     "Draw": 3.95
+     "Nice": 1.7,
+     "Troyes": 4.45,
+     "Draw": 3.75
     }
    },
    "proba_pinnacle_pct": {
-    "Nice": 56.8,
-    "Troyes": 18.7,
-    "Draw": 24.5
+    "Nice": 54.9,
+    "Troyes": 20.2,
+    "Draw": 24.9
    }
   },
   {
@@ -1093,30 +581,30 @@
    "debut_utc": "2026-11-28T19:45:00Z",
    "cotes": {
     "Pinnacle": {
-     "Genoa": 9.95,
-     "Inter Milan": 1.3,
-     "Draw": 6.06
+     "Genoa": 9.68,
+     "Inter Milan": 1.31,
+     "Draw": 6.02
     },
     "Winamax": {
-     "Genoa": 8.0,
-     "Inter Milan": 1.23,
-     "Draw": 5.75
+     "Genoa": 7.75,
+     "Inter Milan": 1.25,
+     "Draw": 5.5
     },
     "Unibet": {
-     "Genoa": 8.5,
-     "Inter Milan": 1.22,
+     "Genoa": 9.5,
+     "Inter Milan": 1.2,
      "Draw": 5.2
     },
     "Betclic": {
-     "Genoa": 8.25,
-     "Inter Milan": 1.24,
-     "Draw": 6.1
+     "Genoa": 8.0,
+     "Inter Milan": 1.28,
+     "Draw": 5.75
     }
    },
    "proba_pinnacle_pct": {
-    "Genoa": 9.7,
-    "Inter Milan": 74.3,
-    "Draw": 15.9
+    "Genoa": 10.0,
+    "Inter Milan": 73.9,
+    "Draw": 16.1
    }
   },
   {
@@ -1125,30 +613,30 @@
    "debut_utc": "2026-11-28T20:00:00Z",
    "cotes": {
     "Pinnacle": {
-     "Alavés": 20.66,
-     "Real Madrid": 1.12,
-     "Draw": 11.01
+     "Alavés": 17.89,
+     "Real Madrid": 1.15,
+     "Draw": 9.34
     },
     "Unibet": {
-     "Alavés": 17.0,
-     "Real Madrid": 1.07,
-     "Draw": 9.0
+     "Alavés": 14.5,
+     "Real Madrid": 1.09,
+     "Draw": 10.5
     },
     "Winamax": {
-     "Alavés": 13.5,
-     "Real Madrid": 1.08,
-     "Draw": 9.5
+     "Alavés": 14.0,
+     "Real Madrid": 1.11,
+     "Draw": 9.0
     },
     "Betclic": {
-     "Alavés": 16.5,
-     "Real Madrid": 1.1,
-     "Draw": 8.5
+     "Alavés": 13.5,
+     "Real Madrid": 1.12,
+     "Draw": 8.75
     }
    },
    "proba_pinnacle_pct": {
-    "Alavés": 4.7,
-    "Real Madrid": 86.5,
-    "Draw": 8.8
+    "Alavés": 5.4,
+    "Real Madrid": 84.2,
+    "Draw": 10.4
    }
   },
   {
@@ -1157,30 +645,30 @@
    "debut_utc": "2026-11-28T20:00:00Z",
    "cotes": {
     "Unibet": {
-     "SC Cambuur": 1.86,
-     "Sparta Rotterdam": 2.65,
-     "Draw": 3.4
+     "SC Cambuur": 1.66,
+     "Sparta Rotterdam": 3.1,
+     "Draw": 3.5
     },
     "Winamax": {
-     "SC Cambuur": 2.0,
-     "Sparta Rotterdam": 2.7,
-     "Draw": 3.65
+     "SC Cambuur": 1.78,
+     "Sparta Rotterdam": 3.15,
+     "Draw": 3.8
     },
     "Betclic": {
-     "SC Cambuur": 2.0,
-     "Sparta Rotterdam": 2.87,
-     "Draw": 3.7
+     "SC Cambuur": 1.78,
+     "Sparta Rotterdam": 3.35,
+     "Draw": 3.85
     },
     "Pinnacle": {
-     "SC Cambuur": 2.11,
-     "Sparta Rotterdam": 3.11,
-     "Draw": 3.96
+     "SC Cambuur": 1.92,
+     "Sparta Rotterdam": 3.62,
+     "Draw": 4.28
     }
    },
    "proba_pinnacle_pct": {
-    "SC Cambuur": 45.2,
-    "Sparta Rotterdam": 30.7,
-    "Draw": 24.1
+    "SC Cambuur": 50.5,
+    "Sparta Rotterdam": 26.8,
+    "Draw": 22.7
    }
   },
   {
@@ -1189,30 +677,990 @@
    "debut_utc": "2026-11-28T20:30:00Z",
    "cotes": {
     "Pinnacle": {
-     "CF Estrela": 4.78,
-     "Vitória SC": 1.69,
-     "Draw": 3.95
+     "CF Estrela": 4.74,
+     "Vitória SC": 1.77,
+     "Draw": 3.88
     },
     "Unibet": {
-     "CF Estrela": 4.5,
-     "Vitória SC": 1.57,
-     "Draw": 3.7
+     "CF Estrela": 4.2,
+     "Vitória SC": 1.62,
+     "Draw": 3.6
     },
     "Winamax": {
-     "CF Estrela": 4.2,
-     "Vitória SC": 1.6,
-     "Draw": 3.65
+     "CF Estrela": 3.95,
+     "Vitória SC": 1.64,
+     "Draw": 3.6
     },
     "Betclic": {
-     "CF Estrela": 4.6,
-     "Vitória SC": 1.63,
-     "Draw": 3.73
+     "CF Estrela": 4.4,
+     "Vitória SC": 1.68,
+     "Draw": 3.75
     }
    },
    "proba_pinnacle_pct": {
-    "CF Estrela": 19.8,
-    "Vitória SC": 56.1,
-    "Draw": 24.0
+    "CF Estrela": 20.4,
+    "Vitória SC": 54.7,
+    "Draw": 24.9
+   }
+  },
+  {
+   "competition": "Super Lig",
+   "match": "Çorum FK vs Kocaelispor",
+   "debut_utc": "2026-11-29T10:30:00Z",
+   "cotes": {
+    "Betclic": {
+     "Kocaelispor": 3.6,
+     "Çorum FK": 1.83,
+     "Draw": 3.28
+    },
+    "Unibet": {
+     "Kocaelispor": 3.35,
+     "Çorum FK": 1.72,
+     "Draw": 3.05
+    },
+    "Winamax": {
+     "Kocaelispor": 3.5,
+     "Çorum FK": 1.88,
+     "Draw": 3.35
+    },
+    "Pinnacle": {
+     "Kocaelispor": 3.98,
+     "Çorum FK": 2.02,
+     "Draw": 3.45
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Kocaelispor": 24.2,
+    "Çorum FK": 47.8,
+    "Draw": 28.0
+   }
+  },
+  {
+   "competition": "Eredivisie",
+   "match": "ADO Den Haag vs FC Utrecht",
+   "debut_utc": "2026-11-29T11:15:00Z",
+   "cotes": {
+    "Winamax": {
+     "ADO Den Haag": 2.4,
+     "FC Utrecht": 2.2,
+     "Draw": 3.4
+    },
+    "Unibet": {
+     "ADO Den Haag": 2.4,
+     "FC Utrecht": 2.1,
+     "Draw": 3.2
+    },
+    "Betclic": {
+     "ADO Den Haag": 2.58,
+     "FC Utrecht": 2.25,
+     "Draw": 3.48
+    },
+    "Pinnacle": {
+     "ADO Den Haag": 2.74,
+     "FC Utrecht": 2.46,
+     "Draw": 3.78
+    }
+   },
+   "proba_pinnacle_pct": {
+    "ADO Den Haag": 35.2,
+    "FC Utrecht": 39.2,
+    "Draw": 25.5
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "Udinese vs Fiorentina",
+   "debut_utc": "2026-11-29T11:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Fiorentina": 2.28,
+     "Udinese": 3.2,
+     "Draw": 3.57
+    },
+    "Winamax": {
+     "Fiorentina": 2.15,
+     "Udinese": 2.8,
+     "Draw": 3.4
+    },
+    "Unibet": {
+     "Fiorentina": 2.05,
+     "Udinese": 2.9,
+     "Draw": 3.3
+    },
+    "Betclic": {
+     "Fiorentina": 2.18,
+     "Udinese": 2.95,
+     "Draw": 3.42
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Fiorentina": 42.5,
+    "Udinese": 30.3,
+    "Draw": 27.2
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Everton vs Liverpool",
+   "debut_utc": "2026-11-29T12:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Everton": 4.8,
+     "Liverpool": 1.76,
+     "Draw": 3.91
+    },
+    "Unibet": {
+     "Everton": 4.1,
+     "Liverpool": 1.63,
+     "Draw": 3.7
+    },
+    "Winamax": {
+     "Everton": 4.1,
+     "Liverpool": 1.66,
+     "Draw": 3.65
+    },
+    "Betclic": {
+     "Everton": 4.0,
+     "Liverpool": 1.69,
+     "Draw": 4.0
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Everton": 20.2,
+    "Liverpool": 55.0,
+    "Draw": 24.8
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Valencia vs CA Osasuna",
+   "debut_utc": "2026-11-29T13:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "CA Osasuna": 3.84,
+     "Valencia": 2.16,
+     "Draw": 3.26
+    },
+    "Unibet": {
+     "CA Osasuna": 3.4,
+     "Valencia": 1.98,
+     "Draw": 3.1
+    },
+    "Winamax": {
+     "CA Osasuna": 3.35,
+     "Valencia": 2.0,
+     "Draw": 3.05
+    },
+    "Betclic": {
+     "CA Osasuna": 3.43,
+     "Valencia": 2.08,
+     "Draw": 3.13
+    }
+   },
+   "proba_pinnacle_pct": {
+    "CA Osasuna": 25.3,
+    "Valencia": 44.9,
+    "Draw": 29.8
+   }
+  },
+  {
+   "competition": "Super Lig",
+   "match": "Eyüpspor vs Basaksehir",
+   "debut_utc": "2026-11-29T13:00:00Z",
+   "cotes": {
+    "Betclic": {
+     "Basaksehir": 1.34,
+     "Eyüpspor": 6.25,
+     "Draw": 4.5
+    },
+    "Unibet": {
+     "Basaksehir": 1.28,
+     "Eyüpspor": 5.5,
+     "Draw": 4.0
+    },
+    "Winamax": {
+     "Basaksehir": 1.34,
+     "Eyüpspor": 5.5,
+     "Draw": 4.4
+    },
+    "Pinnacle": {
+     "Basaksehir": 1.41,
+     "Eyüpspor": 7.08,
+     "Draw": 5.29
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Basaksehir": 68.2,
+    "Eyüpspor": 13.6,
+    "Draw": 18.2
+   }
+  },
+  {
+   "competition": "Eredivisie",
+   "match": "Feyenoord vs Ajax",
+   "debut_utc": "2026-11-29T13:30:00Z",
+   "cotes": {
+    "Unibet": {
+     "Ajax": 2.45,
+     "Feyenoord": 1.96,
+     "Draw": 3.4
+    },
+    "Betclic": {
+     "Ajax": 2.63,
+     "Feyenoord": 2.12,
+     "Draw": 3.73
+    },
+    "Winamax": {
+     "Ajax": 2.5,
+     "Feyenoord": 2.1,
+     "Draw": 3.65
+    },
+    "Pinnacle": {
+     "Ajax": 2.86,
+     "Feyenoord": 2.26,
+     "Draw": 4.09
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Ajax": 33.7,
+    "Feyenoord": 42.7,
+    "Draw": 23.6
+   }
+  },
+  {
+   "competition": "Eredivisie",
+   "match": "Fortuna Sittard vs Heerenveen",
+   "debut_utc": "2026-11-29T13:30:00Z",
+   "cotes": {
+    "Unibet": {
+     "Fortuna Sittard": 3.1,
+     "Heerenveen": 1.73,
+     "Draw": 3.25
+    },
+    "Betclic": {
+     "Fortuna Sittard": 3.38,
+     "Heerenveen": 1.84,
+     "Draw": 3.55
+    },
+    "Winamax": {
+     "Fortuna Sittard": 3.15,
+     "Heerenveen": 1.84,
+     "Draw": 3.5
+    },
+    "Pinnacle": {
+     "Fortuna Sittard": 3.7,
+     "Heerenveen": 1.94,
+     "Draw": 3.96
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Fortuna Sittard": 26.0,
+    "Heerenveen": 49.6,
+    "Draw": 24.3
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "Auxerre vs Marseille",
+   "debut_utc": "2026-11-29T14:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Auxerre": 3.64,
+     "Marseille": 2.02,
+     "Draw": 3.81
+    },
+    "Winamax": {
+     "Auxerre": 3.25,
+     "Marseille": 1.88,
+     "Draw": 3.6
+    },
+    "Unibet": {
+     "Auxerre": 3.5,
+     "Marseille": 1.78,
+     "Draw": 3.7
+    },
+    "Betclic": {
+     "Auxerre": 3.65,
+     "Marseille": 1.84,
+     "Draw": 3.68
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Auxerre": 26.6,
+    "Marseille": 48.0,
+    "Draw": 25.4
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "Sassuolo vs Napoli",
+   "debut_utc": "2026-11-29T14:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Napoli": 1.67,
+     "Sassuolo": 4.72,
+     "Draw": 4.48
+    },
+    "Winamax": {
+     "Napoli": 1.58,
+     "Sassuolo": 4.2,
+     "Draw": 4.0
+    },
+    "Unibet": {
+     "Napoli": 1.54,
+     "Sassuolo": 4.4,
+     "Draw": 3.9
+    },
+    "Betclic": {
+     "Napoli": 1.61,
+     "Sassuolo": 4.5,
+     "Draw": 4.05
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Napoli": 57.9,
+    "Sassuolo": 20.5,
+    "Draw": 21.6
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Fulham vs Bournemouth",
+   "debut_utc": "2026-11-29T14:05:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Bournemouth": 2.53,
+     "Fulham": 2.85,
+     "Draw": 3.51
+    },
+    "Unibet": {
+     "Bournemouth": 2.25,
+     "Fulham": 2.65,
+     "Draw": 3.2
+    },
+    "Winamax": {
+     "Bournemouth": 2.3,
+     "Fulham": 2.55,
+     "Draw": 3.35
+    },
+    "Betclic": {
+     "Bournemouth": 2.33,
+     "Fulham": 2.77,
+     "Draw": 3.35
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Bournemouth": 38.3,
+    "Fulham": 34.0,
+    "Draw": 27.6
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Brighton and Hove Albion vs Newcastle United",
+   "debut_utc": "2026-11-29T14:05:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Brighton and Hove Albion": 1.58,
+     "Newcastle United": 5.47,
+     "Draw": 4.56
+    },
+    "Unibet": {
+     "Brighton and Hove Albion": 1.45,
+     "Newcastle United": 4.9,
+     "Draw": 4.2
+    },
+    "Winamax": {
+     "Brighton and Hove Albion": 1.5,
+     "Newcastle United": 4.7,
+     "Draw": 4.3
+    },
+    "Betclic": {
+     "Brighton and Hove Albion": 1.5,
+     "Newcastle United": 5.1,
+     "Draw": 4.35
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brighton and Hove Albion": 61.1,
+    "Newcastle United": 17.7,
+    "Draw": 21.2
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Crystal Palace vs Hull City",
+   "debut_utc": "2026-11-29T14:05:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Crystal Palace": 1.96,
+     "Hull City": 3.89,
+     "Draw": 3.76
+    },
+    "Unibet": {
+     "Crystal Palace": 1.74,
+     "Hull City": 3.6,
+     "Draw": 3.5
+    },
+    "Winamax": {
+     "Crystal Palace": 1.82,
+     "Hull City": 3.5,
+     "Draw": 3.6
+    },
+    "Betclic": {
+     "Crystal Palace": 1.84,
+     "Hull City": 3.7,
+     "Draw": 3.63
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Crystal Palace": 49.4,
+    "Hull City": 24.9,
+    "Draw": 25.7
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Sunderland vs Tottenham Hotspur",
+   "debut_utc": "2026-11-29T14:05:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Sunderland": 4.18,
+     "Tottenham Hotspur": 1.98,
+     "Draw": 3.49
+    },
+    "Unibet": {
+     "Sunderland": 3.6,
+     "Tottenham Hotspur": 1.85,
+     "Draw": 3.2
+    },
+    "Winamax": {
+     "Sunderland": 3.5,
+     "Tottenham Hotspur": 1.88,
+     "Draw": 3.3
+    },
+    "Betclic": {
+     "Sunderland": 3.78,
+     "Tottenham Hotspur": 1.89,
+     "Draw": 3.38
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Sunderland": 23.2,
+    "Tottenham Hotspur": 49.0,
+    "Draw": 27.8
+   }
+  },
+  {
+   "competition": "Bundesliga",
+   "match": "SC Freiburg vs RB Leipzig",
+   "debut_utc": "2026-11-29T14:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "RB Leipzig": 2.44,
+     "SC Freiburg": 2.72,
+     "Draw": 3.95
+    },
+    "Winamax": {
+     "RB Leipzig": 2.2,
+     "SC Freiburg": 2.5,
+     "Draw": 3.65
+    },
+    "Unibet": {
+     "RB Leipzig": 2.15,
+     "SC Freiburg": 2.6,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "RB Leipzig": 2.28,
+     "SC Freiburg": 2.63,
+     "Draw": 3.68
+    }
+   },
+   "proba_pinnacle_pct": {
+    "RB Leipzig": 39.8,
+    "SC Freiburg": 35.7,
+    "Draw": 24.6
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Deportivo La Coruña vs Barcelona",
+   "debut_utc": "2026-11-29T15:15:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Barcelona": 1.2,
+     "Deportivo La Coruña": 9.97,
+     "Draw": 7.44
+    },
+    "Unibet": {
+     "Barcelona": 1.14,
+     "Deportivo La Coruña": 9.5,
+     "Draw": 6.8
+    },
+    "Winamax": {
+     "Barcelona": 1.15,
+     "Deportivo La Coruña": 8.5,
+     "Draw": 7.25
+    },
+    "Betclic": {
+     "Barcelona": 1.19,
+     "Deportivo La Coruña": 9.5,
+     "Draw": 7.0
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Barcelona": 78.0,
+    "Deportivo La Coruña": 9.4,
+    "Draw": 12.6
+   }
+  },
+  {
+   "competition": "Eredivisie",
+   "match": "FC Zwolle vs AZ Alkmaar",
+   "debut_utc": "2026-11-29T15:45:00Z",
+   "cotes": {
+    "Betclic": {
+     "AZ Alkmaar": 1.46,
+     "FC Zwolle": 4.85,
+     "Draw": 4.3
+    },
+    "Unibet": {
+     "AZ Alkmaar": 1.39,
+     "FC Zwolle": 4.35,
+     "Draw": 3.85
+    },
+    "Winamax": {
+     "AZ Alkmaar": 1.46,
+     "FC Zwolle": 4.4,
+     "Draw": 4.1
+    },
+    "Pinnacle": {
+     "AZ Alkmaar": 1.54,
+     "FC Zwolle": 5.31,
+     "Draw": 4.66
+    }
+   },
+   "proba_pinnacle_pct": {
+    "AZ Alkmaar": 61.7,
+    "FC Zwolle": 17.9,
+    "Draw": 20.4
+   }
+  },
+  {
+   "competition": "Super Lig",
+   "match": "Fenerbahce vs Erzurum BB",
+   "debut_utc": "2026-11-29T16:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Erzurum BB": 8.3,
+     "Fenerbahce": 1.14,
+     "Draw": 4.75
+    },
+    "Betclic": {
+     "Erzurum BB": 9.75,
+     "Fenerbahce": 1.18,
+     "Draw": 5.5
+    },
+    "Pinnacle": {
+     "Erzurum BB": 11.99,
+     "Fenerbahce": 1.21,
+     "Draw": 6.66
+    },
+    "Winamax": {
+     "Erzurum BB": 8.0,
+     "Fenerbahce": 1.18,
+     "Draw": 5.3
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Erzurum BB": 7.9,
+    "Fenerbahce": 78.0,
+    "Draw": 14.2
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "Toulouse vs Rennes",
+   "debut_utc": "2026-11-29T16:15:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Rennes": 2.92,
+     "Toulouse": 2.39,
+     "Draw": 3.71
+    },
+    "Winamax": {
+     "Rennes": 2.65,
+     "Toulouse": 2.2,
+     "Draw": 3.45
+    },
+    "Unibet": {
+     "Rennes": 2.65,
+     "Toulouse": 2.2,
+     "Draw": 3.3
+    },
+    "Betclic": {
+     "Rennes": 2.77,
+     "Toulouse": 2.27,
+     "Draw": 3.48
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Rennes": 33.2,
+    "Toulouse": 40.6,
+    "Draw": 26.2
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Arsenal vs Manchester City",
+   "debut_utc": "2026-11-29T16:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Arsenal": 2.06,
+     "Manchester City": 3.65,
+     "Draw": 3.68
+    },
+    "Unibet": {
+     "Arsenal": 1.88,
+     "Manchester City": 3.2,
+     "Draw": 3.5
+    },
+    "Winamax": {
+     "Arsenal": 1.9,
+     "Manchester City": 3.25,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "Arsenal": 1.93,
+     "Manchester City": 3.45,
+     "Draw": 3.53
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Arsenal": 47.1,
+    "Manchester City": 26.6,
+    "Draw": 26.4
+   }
+  },
+  {
+   "competition": "Bundesliga",
+   "match": "TSG Hoffenheim vs Augsburg",
+   "debut_utc": "2026-11-29T16:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Augsburg": 4.15,
+     "TSG Hoffenheim": 1.73,
+     "Draw": 4.68
+    },
+    "Winamax": {
+     "Augsburg": 3.6,
+     "TSG Hoffenheim": 1.62,
+     "Draw": 4.4
+    },
+    "Unibet": {
+     "Augsburg": 3.8,
+     "TSG Hoffenheim": 1.59,
+     "Draw": 4.2
+    },
+    "Betclic": {
+     "Augsburg": 3.88,
+     "TSG Hoffenheim": 1.67,
+     "Draw": 4.25
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Augsburg": 23.3,
+    "TSG Hoffenheim": 56.0,
+    "Draw": 20.7
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "AS Roma vs Monza",
+   "debut_utc": "2026-11-29T17:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "AS Roma": 1.21,
+     "Monza": 12.38,
+     "Draw": 7.72
+    },
+    "Winamax": {
+     "AS Roma": 1.15,
+     "Monza": 10.0,
+     "Draw": 7.5
+    },
+    "Unibet": {
+     "AS Roma": 1.12,
+     "Monza": 11.0,
+     "Draw": 6.8
+    },
+    "Betclic": {
+     "AS Roma": 1.16,
+     "Monza": 11.25,
+     "Draw": 7.0
+    }
+   },
+   "proba_pinnacle_pct": {
+    "AS Roma": 79.7,
+    "Monza": 7.8,
+    "Draw": 12.5
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Celta Vigo vs Villarreal",
+   "debut_utc": "2026-11-29T17:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Celta Vigo": 2.78,
+     "Villarreal": 2.56,
+     "Draw": 3.59
+    },
+    "Unibet": {
+     "Celta Vigo": 2.6,
+     "Villarreal": 2.3,
+     "Draw": 3.3
+    },
+    "Winamax": {
+     "Celta Vigo": 2.55,
+     "Villarreal": 2.35,
+     "Draw": 3.35
+    },
+    "Betclic": {
+     "Celta Vigo": 2.67,
+     "Villarreal": 2.38,
+     "Draw": 3.38
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Celta Vigo": 35.0,
+    "Villarreal": 38.0,
+    "Draw": 27.1
+   }
+  },
+  {
+   "competition": "Liga Portugal",
+   "match": "Gil Vicente vs Estoril",
+   "debut_utc": "2026-11-29T18:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Estoril": 4.39,
+     "Gil Vicente": 1.79,
+     "Draw": 3.78
+    },
+    "Unibet": {
+     "Estoril": 4.0,
+     "Gil Vicente": 1.7,
+     "Draw": 3.4
+    },
+    "Winamax": {
+     "Estoril": 3.8,
+     "Gil Vicente": 1.72,
+     "Draw": 3.45
+    },
+    "Betclic": {
+     "Estoril": 4.1,
+     "Gil Vicente": 1.75,
+     "Draw": 3.5
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Estoril": 21.7,
+    "Gil Vicente": 53.2,
+    "Draw": 25.2
+   }
+  },
+  {
+   "competition": "Bundesliga",
+   "match": "Borussia Dortmund vs Bayer Leverkusen",
+   "debut_utc": "2026-11-29T18:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Bayer Leverkusen": 3.07,
+     "Borussia Dortmund": 2.17,
+     "Draw": 4.09
+    },
+    "Winamax": {
+     "Bayer Leverkusen": 2.8,
+     "Borussia Dortmund": 2.0,
+     "Draw": 3.8
+    },
+    "Unibet": {
+     "Bayer Leverkusen": 2.9,
+     "Borussia Dortmund": 1.96,
+     "Draw": 3.7
+    },
+    "Betclic": {
+     "Bayer Leverkusen": 2.93,
+     "Borussia Dortmund": 2.07,
+     "Draw": 3.78
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Bayer Leverkusen": 31.6,
+    "Borussia Dortmund": 44.7,
+    "Draw": 23.7
+   }
+  },
+  {
+   "competition": "Eredivisie",
+   "match": "NEC Nijmegen vs FC Twente Enschede",
+   "debut_utc": "2026-11-29T19:00:00Z",
+   "cotes": {
+    "Winamax": {
+     "FC Twente Enschede": 1.68,
+     "NEC Nijmegen": 3.5,
+     "Draw": 3.8
+    },
+    "Unibet": {
+     "FC Twente Enschede": 1.58,
+     "NEC Nijmegen": 3.45,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "FC Twente Enschede": 1.68,
+     "NEC Nijmegen": 3.78,
+     "Draw": 3.85
+    },
+    "Pinnacle": {
+     "FC Twente Enschede": 1.76,
+     "NEC Nijmegen": 3.99,
+     "Draw": 4.33
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Twente Enschede": 54.1,
+    "NEC Nijmegen": 23.9,
+    "Draw": 22.0
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "Lyon vs AS Monaco",
+   "debut_utc": "2026-11-29T19:45:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "AS Monaco": 3.12,
+     "Lyon": 2.43,
+     "Draw": 3.34
+    },
+    "Winamax": {
+     "AS Monaco": 2.75,
+     "Lyon": 2.25,
+     "Draw": 3.25
+    },
+    "Unibet": {
+     "AS Monaco": 2.85,
+     "Lyon": 2.15,
+     "Draw": 3.2
+    },
+    "Betclic": {
+     "AS Monaco": 2.8,
+     "Lyon": 2.3,
+     "Draw": 3.35
+    }
+   },
+   "proba_pinnacle_pct": {
+    "AS Monaco": 31.1,
+    "Lyon": 39.9,
+    "Draw": 29.0
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "Como vs Juventus",
+   "debut_utc": "2026-11-29T19:45:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Como": 2.03,
+     "Juventus": 3.91,
+     "Draw": 3.54
+    },
+    "Winamax": {
+     "Como": 1.9,
+     "Juventus": 3.35,
+     "Draw": 3.45
+    },
+    "Unibet": {
+     "Como": 1.86,
+     "Juventus": 3.4,
+     "Draw": 3.3
+    },
+    "Betclic": {
+     "Como": 1.92,
+     "Juventus": 3.58,
+     "Draw": 3.45
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Como": 47.8,
+    "Juventus": 24.8,
+    "Draw": 27.4
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Real Sociedad vs Sevilla",
+   "debut_utc": "2026-11-29T20:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Real Sociedad": 2.13,
+     "Sevilla": 3.36,
+     "Draw": 3.78
+    },
+    "Unibet": {
+     "Real Sociedad": 1.96,
+     "Sevilla": 2.8,
+     "Draw": 3.0
+    },
+    "Winamax": {
+     "Real Sociedad": 2.0,
+     "Sevilla": 3.0,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "Real Sociedad": 2.05,
+     "Sevilla": 3.15,
+     "Draw": 3.48
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Real Sociedad": 45.5,
+    "Sevilla": 28.8,
+    "Draw": 25.6
+   }
+  },
+  {
+   "competition": "Liga Portugal",
+   "match": "FC Porto vs Sporting Lisbon",
+   "debut_utc": "2026-11-29T20:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "FC Porto": 1.93,
+     "Sporting Lisbon": 4.45,
+     "Draw": 3.27
+    },
+    "Unibet": {
+     "FC Porto": 1.8,
+     "Sporting Lisbon": 3.8,
+     "Draw": 3.2
+    },
+    "Winamax": {
+     "FC Porto": 1.8,
+     "Sporting Lisbon": 3.6,
+     "Draw": 3.25
+    },
+    "Betclic": {
+     "FC Porto": 1.84,
+     "Sporting Lisbon": 3.9,
+     "Draw": 3.33
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Porto": 49.4,
+    "Sporting Lisbon": 21.4,
+    "Draw": 29.2
    }
   }
  ]

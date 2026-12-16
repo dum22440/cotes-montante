@@ -1,7 +1,485 @@
 {
- "mis_a_jour_utc": "2026-12-16T01:32:25Z",
+ "mis_a_jour_utc": "2026-12-16T16:18:26Z",
  "horizon_heures": 36,
- "requetes_restantes_ce_mois": "346",
+ "requetes_restantes_ce_mois": "335",
  "erreurs": [],
- "matchs": []
+ "matchs": [
+  {
+   "competition": "Conference League",
+   "match": "Inter Club d'Escaldes vs AGF Aarhus",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "AGF Aarhus": 1.48,
+     "Inter Club d'Escaldes": 4.7,
+     "Draw": 4.3
+    },
+    "Betclic": {
+     "AGF Aarhus": 1.5,
+     "Inter Club d'Escaldes": 5.25,
+     "Draw": 4.5
+    },
+    "Pinnacle": {
+     "AGF Aarhus": 1.52,
+     "Inter Club d'Escaldes": 5.42,
+     "Draw": 4.65
+    }
+   },
+   "proba_pinnacle_pct": {
+    "AGF Aarhus": 62.2,
+    "Inter Club d'Escaldes": 17.4,
+    "Draw": 20.3
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "AS Monaco vs Lincoln Red Imps FC",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Betclic": {
+     "AS Monaco": 1.03,
+     "Lincoln Red Imps FC": 35.0,
+     "Draw": 12.75
+    },
+    "Unibet": {
+     "AS Monaco": 1.02,
+     "Lincoln Red Imps FC": 27.0,
+     "Draw": 9.5
+    }
+   },
+   "proba_pinnacle_pct": null
+  },
+  {
+   "competition": "Conference League",
+   "match": "Ajax vs Getafe",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Betclic": {
+     "Ajax": 1.4,
+     "Getafe": 6.5,
+     "Draw": 4.7
+    },
+    "Unibet": {
+     "Ajax": 1.38,
+     "Getafe": 5.7,
+     "Draw": 4.6
+    },
+    "Pinnacle": {
+     "Ajax": 1.43,
+     "Getafe": 6.67,
+     "Draw": 4.76
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Ajax": 66.0,
+    "Getafe": 14.2,
+    "Draw": 19.8
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "Atalanta BC vs Mjällby AIF",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Betclic": {
+     "Atalanta BC": 1.17,
+     "Mjällby AIF": 12.25,
+     "Draw": 7.0
+    },
+    "Unibet": {
+     "Atalanta BC": 1.13,
+     "Mjällby AIF": 11.0,
+     "Draw": 6.8
+    },
+    "Pinnacle": {
+     "Atalanta BC": 1.18,
+     "Mjällby AIF": 12.5,
+     "Draw": 7.17
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Atalanta BC": 79.4,
+    "Mjällby AIF": 7.5,
+    "Draw": 13.1
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "Panathinaikos FC vs Brighton and Hove Albion",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Brighton and Hove Albion": 1.77,
+     "Panathinaikos FC": 3.8,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "Brighton and Hove Albion": 1.78,
+     "Panathinaikos FC": 4.05,
+     "Draw": 3.7
+    },
+    "Pinnacle": {
+     "Brighton and Hove Albion": 1.8,
+     "Panathinaikos FC": 4.31,
+     "Draw": 3.73
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brighton and Hove Albion": 52.6,
+    "Panathinaikos FC": 22.0,
+    "Draw": 25.4
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "Universitatea Craiova vs FC Copenhagen",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FC Copenhagen": 2.65,
+     "Universitatea Craiova": 2.3,
+     "Draw": 3.2
+    },
+    "Betclic": {
+     "FC Copenhagen": 2.8,
+     "Universitatea Craiova": 2.35,
+     "Draw": 3.35
+    },
+    "Pinnacle": {
+     "FC Copenhagen": 2.92,
+     "Universitatea Craiova": 2.4,
+     "Draw": 3.41
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Copenhagen": 32.5,
+    "Universitatea Craiova": 39.6,
+    "Draw": 27.9
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "FK Jablonec vs FC Iberia 1999",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FC Iberia 1999": 6.1,
+     "FK Jablonec": 1.38,
+     "Draw": 4.3
+    },
+    "Betclic": {
+     "FC Iberia 1999": 6.6,
+     "FK Jablonec": 1.4,
+     "Draw": 4.65
+    },
+    "Pinnacle": {
+     "FC Iberia 1999": 6.9,
+     "FK Jablonec": 1.44,
+     "Draw": 4.57
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Iberia 1999": 13.7,
+    "FK Jablonec": 65.6,
+    "Draw": 20.7
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "FC Twente Enschede vs FC Kairat",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FC Kairat": 12.0,
+     "FC Twente Enschede": 1.13,
+     "Draw": 6.5
+    },
+    "Betclic": {
+     "FC Kairat": 14.0,
+     "FC Twente Enschede": 1.14,
+     "Draw": 7.5
+    },
+    "Pinnacle": {
+     "FC Kairat": 14.21,
+     "FC Twente Enschede": 1.16,
+     "Draw": 7.92
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Kairat": 6.6,
+    "FC Twente Enschede": 81.4,
+    "Draw": 11.9
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "FC Lugano vs Sint Truiden",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Betclic": {
+     "FC Lugano": 2.03,
+     "Sint Truiden": 3.12,
+     "Draw": 3.75
+    },
+    "Unibet": {
+     "FC Lugano": 2.0,
+     "Sint Truiden": 2.9,
+     "Draw": 3.6
+    },
+    "Pinnacle": {
+     "FC Lugano": 2.12,
+     "Sint Truiden": 3.14,
+     "Draw": 3.8
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Lugano": 44.8,
+    "Sint Truiden": 30.2,
+    "Draw": 25.0
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "FC Midtjylland vs Hajduk Split",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FC Midtjylland": 1.51,
+     "Hajduk Split": 4.6,
+     "Draw": 4.1
+    },
+    "Betclic": {
+     "FC Midtjylland": 1.54,
+     "Hajduk Split": 5.1,
+     "Draw": 4.2
+    },
+    "Pinnacle": {
+     "FC Midtjylland": 1.57,
+     "Hajduk Split": 5.46,
+     "Draw": 4.19
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Midtjylland": 60.2,
+    "Hajduk Split": 17.3,
+    "Draw": 22.5
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "FC Nordsjaelland vs KuPS Kuopio",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FC Nordsjaelland": 1.1,
+     "KuPS Kuopio": 14.0,
+     "Draw": 7.1
+    },
+    "Betclic": {
+     "FC Nordsjaelland": 1.11,
+     "KuPS Kuopio": 16.5,
+     "Draw": 8.5
+    },
+    "Pinnacle": {
+     "FC Nordsjaelland": 1.12,
+     "KuPS Kuopio": 17.08,
+     "Draw": 9.67
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Nordsjaelland": 84.6,
+    "KuPS Kuopio": 5.6,
+    "Draw": 9.8
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "PFC CSKA Sofia vs FC Thun",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FC Thun": 4.2,
+     "PFC CSKA Sofia": 1.6,
+     "Draw": 3.9
+    },
+    "Betclic": {
+     "FC Thun": 4.5,
+     "PFC CSKA Sofia": 1.63,
+     "Draw": 4.1
+    },
+    "Pinnacle": {
+     "FC Thun": 4.69,
+     "PFC CSKA Sofia": 1.66,
+     "Draw": 4.13
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FC Thun": 20.2,
+    "PFC CSKA Sofia": 57.0,
+    "Draw": 22.9
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "FK Borac Banja Luka vs Riga FC",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FK Borac Banja Luka": 1.86,
+     "Riga FC": 3.4,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "FK Borac Banja Luka": 1.86,
+     "Riga FC": 3.6,
+     "Draw": 3.78
+    },
+    "Pinnacle": {
+     "FK Borac Banja Luka": 1.88,
+     "Riga FC": 3.8,
+     "Draw": 3.85
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FK Borac Banja Luka": 50.4,
+    "Riga FC": 24.9,
+    "Draw": 24.6
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "FK Kauno Žalgiris vs SC Freiburg",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "FK Kauno Žalgiris": 10.0,
+     "SC Freiburg": 1.19,
+     "Draw": 5.5
+    },
+    "Betclic": {
+     "FK Kauno Žalgiris": 11.5,
+     "SC Freiburg": 1.2,
+     "Draw": 6.25
+    },
+    "Pinnacle": {
+     "FK Kauno Žalgiris": 11.24,
+     "SC Freiburg": 1.22,
+     "Draw": 6.37
+    }
+   },
+   "proba_pinnacle_pct": {
+    "FK Kauno Žalgiris": 8.3,
+    "SC Freiburg": 76.9,
+    "Draw": 14.7
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "Gent vs SK Brann",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Gent": 1.61,
+     "SK Brann": 4.1,
+     "Draw": 3.9
+    },
+    "Betclic": {
+     "Gent": 1.64,
+     "SK Brann": 4.4,
+     "Draw": 4.15
+    },
+    "Pinnacle": {
+     "Gent": 1.67,
+     "SK Brann": 4.51,
+     "Draw": 4.2
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Gent": 56.6,
+    "SK Brann": 20.9,
+    "Draw": 22.5
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "Pafos FC vs Hearts",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Hearts": 2.65,
+     "Pafos FC": 2.2,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "Hearts": 2.67,
+     "Pafos FC": 2.3,
+     "Draw": 3.7
+    },
+    "Pinnacle": {
+     "Hearts": 2.78,
+     "Pafos FC": 2.29,
+     "Draw": 3.89
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Hearts": 34.1,
+    "Pafos FC": 41.5,
+    "Draw": 24.4
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "SC Braga vs KF Egnatia",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "KF Egnatia": 10.0,
+     "SC Braga": 1.18,
+     "Draw": 5.7
+    },
+    "Betclic": {
+     "KF Egnatia": 10.5,
+     "SC Braga": 1.21,
+     "Draw": 6.25
+    },
+    "Pinnacle": {
+     "KF Egnatia": 11.27,
+     "SC Braga": 1.24,
+     "Draw": 5.96
+    }
+   },
+   "proba_pinnacle_pct": {
+    "KF Egnatia": 8.3,
+    "SC Braga": 75.9,
+    "Draw": 15.8
+   }
+  },
+  {
+   "competition": "Conference League",
+   "match": "Red Star Belgrade vs Trabzonspor",
+   "debut_utc": "2026-12-17T20:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Red Star Belgrade": 2.15,
+     "Trabzonspor": 2.8,
+     "Draw": 3.3
+    },
+    "Betclic": {
+     "Red Star Belgrade": 2.2,
+     "Trabzonspor": 2.9,
+     "Draw": 3.55
+    },
+    "Pinnacle": {
+     "Red Star Belgrade": 2.2,
+     "Trabzonspor": 3.07,
+     "Draw": 3.67
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Red Star Belgrade": 43.2,
+    "Trabzonspor": 30.9,
+    "Draw": 25.9
+   }
+  }
+ ]
 }

@@ -1,72 +1,7 @@
 {
- "mis_a_jour_utc": "2026-12-22T12:57:39Z",
+ "mis_a_jour_utc": "2026-12-23T12:40:43Z",
  "horizon_heures": 36,
- "requetes_restantes_ce_mois": "275",
+ "requetes_restantes_ce_mois": "265",
  "erreurs": [],
- "matchs": [
-  {
-   "competition": "Liga Portugal",
-   "match": "Braga vs Académico de Viseu",
-   "debut_utc": "2026-12-22T18:45:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Académico de Viseu": 7.19,
-     "Braga": 1.46,
-     "Draw": 4.78
-    },
-    "Winamax": {
-     "Académico de Viseu": 5.9,
-     "Braga": 1.39,
-     "Draw": 4.3
-    },
-    "Unibet": {
-     "Académico de Viseu": 6.7,
-     "Braga": 1.36,
-     "Draw": 4.2
-    },
-    "Betclic": {
-     "Académico de Viseu": 6.4,
-     "Braga": 1.42,
-     "Draw": 4.55
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Académico de Viseu": 13.5,
-    "Braga": 66.3,
-    "Draw": 20.2
-   }
-  },
-  {
-   "competition": "Liga Portugal",
-   "match": "Sporting Lisbon vs Estoril",
-   "debut_utc": "2026-12-22T20:45:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Estoril": 12.9,
-     "Sporting Lisbon": 1.19,
-     "Draw": 8.01
-    },
-    "Winamax": {
-     "Estoril": 11.0,
-     "Sporting Lisbon": 1.15,
-     "Draw": 7.75
-    },
-    "Unibet": {
-     "Estoril": 12.0,
-     "Sporting Lisbon": 1.18,
-     "Draw": 7.0
-    },
-    "Betclic": {
-     "Estoril": 11.75,
-     "Sporting Lisbon": 1.18,
-     "Draw": 6.75
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Estoril": 7.4,
-    "Sporting Lisbon": 80.6,
-    "Draw": 12.0
-   }
-  }
- ]
+ "matchs": []
 }

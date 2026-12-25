@@ -1,7 +1,232 @@
 {
- "mis_a_jour_utc": "2026-12-24T12:47:19Z",
+ "mis_a_jour_utc": "2026-12-25T12:36:32Z",
  "horizon_heures": 36,
- "requetes_restantes_ce_mois": "255",
+ "requetes_restantes_ce_mois": "245",
  "erreurs": [],
- "matchs": []
+ "matchs": [
+  {
+   "competition": "Premier League",
+   "match": "Aston Villa vs Leeds United",
+   "debut_utc": "2026-12-26T12:30:00Z",
+   "cotes": {
+    "Winamax": {
+     "Aston Villa": 2.1,
+     "Leeds United": 3.0,
+     "Draw": 3.45
+    },
+    "Unibet": {
+     "Aston Villa": 2.05,
+     "Leeds United": 3.1,
+     "Draw": 3.3
+    },
+    "Betclic": {
+     "Aston Villa": 2.1,
+     "Leeds United": 3.18,
+     "Draw": 3.45
+    },
+    "Pinnacle": {
+     "Aston Villa": 2.19,
+     "Leeds United": 3.39,
+     "Draw": 3.57
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Aston Villa": 44.3,
+    "Leeds United": 28.6,
+    "Draw": 27.2
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Tottenham Hotspur vs Bournemouth",
+   "debut_utc": "2026-12-26T15:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Bournemouth": 2.9,
+     "Tottenham Hotspur": 2.1,
+     "Draw": 3.4
+    },
+    "Betclic": {
+     "Bournemouth": 2.98,
+     "Tottenham Hotspur": 2.17,
+     "Draw": 3.5
+    },
+    "Winamax": {
+     "Bournemouth": 2.85,
+     "Tottenham Hotspur": 2.1,
+     "Draw": 3.55
+    },
+    "Pinnacle": {
+     "Bournemouth": 3.26,
+     "Tottenham Hotspur": 2.25,
+     "Draw": 3.58
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Bournemouth": 29.8,
+    "Tottenham Hotspur": 43.1,
+    "Draw": 27.1
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Ipswich Town vs Brentford",
+   "debut_utc": "2026-12-26T15:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Brentford": 1.61,
+     "Ipswich Town": 4.3,
+     "Draw": 3.9
+    },
+    "Winamax": {
+     "Brentford": 1.62,
+     "Ipswich Town": 4.1,
+     "Draw": 4.2
+    },
+    "Betclic": {
+     "Brentford": 1.59,
+     "Ipswich Town": 4.65,
+     "Draw": 4.2
+    },
+    "Pinnacle": {
+     "Brentford": 1.69,
+     "Ipswich Town": 4.7,
+     "Draw": 4.34
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brentford": 57.2,
+    "Ipswich Town": 20.6,
+    "Draw": 22.3
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Fulham vs Brighton and Hove Albion",
+   "debut_utc": "2026-12-26T15:00:00Z",
+   "cotes": {
+    "Betclic": {
+     "Brighton and Hove Albion": 1.81,
+     "Fulham": 3.95,
+     "Draw": 3.65
+    },
+    "Winamax": {
+     "Brighton and Hove Albion": 1.82,
+     "Fulham": 3.7,
+     "Draw": 3.65
+    },
+    "Unibet": {
+     "Brighton and Hove Albion": 1.8,
+     "Fulham": 3.8,
+     "Draw": 3.4
+    },
+    "Pinnacle": {
+     "Brighton and Hove Albion": 1.9,
+     "Fulham": 4.19,
+     "Draw": 3.75
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brighton and Hove Albion": 51.0,
+    "Fulham": 23.1,
+    "Draw": 25.8
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Everton vs Sunderland",
+   "debut_utc": "2026-12-26T15:00:00Z",
+   "cotes": {
+    "Winamax": {
+     "Everton": 1.84,
+     "Sunderland": 4.1,
+     "Draw": 3.4
+    },
+    "Unibet": {
+     "Everton": 1.8,
+     "Sunderland": 4.1,
+     "Draw": 3.3
+    },
+    "Betclic": {
+     "Everton": 1.78,
+     "Sunderland": 4.35,
+     "Draw": 3.48
+    },
+    "Pinnacle": {
+     "Everton": 1.9,
+     "Sunderland": 4.54,
+     "Draw": 3.48
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Everton": 50.9,
+    "Sunderland": 21.3,
+    "Draw": 27.8
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Hull City vs Liverpool",
+   "debut_utc": "2026-12-26T17:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Hull City": 6.04,
+     "Liverpool": 1.53,
+     "Draw": 4.64
+    },
+    "Winamax": {
+     "Hull City": 5.2,
+     "Liverpool": 1.48,
+     "Draw": 4.4
+    },
+    "Unibet": {
+     "Hull City": 5.4,
+     "Liverpool": 1.49,
+     "Draw": 4.5
+    },
+    "Betclic": {
+     "Hull City": 5.4,
+     "Liverpool": 1.49,
+     "Draw": 4.5
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Hull City": 16.0,
+    "Liverpool": 63.2,
+    "Draw": 20.8
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Newcastle United vs Manchester City",
+   "debut_utc": "2026-12-26T20:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Manchester City": 1.89,
+     "Newcastle United": 3.84,
+     "Draw": 4.11
+    },
+    "Winamax": {
+     "Manchester City": 1.78,
+     "Newcastle United": 3.4,
+     "Draw": 3.95
+    },
+    "Unibet": {
+     "Manchester City": 1.82,
+     "Newcastle United": 3.7,
+     "Draw": 3.9
+    },
+    "Betclic": {
+     "Manchester City": 1.81,
+     "Newcastle United": 3.7,
+     "Draw": 3.9
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Manchester City": 51.2,
+    "Newcastle United": 25.2,
+    "Draw": 23.6
+   }
+  }
+ ]
 }

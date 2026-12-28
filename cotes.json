@@ -1,167 +1,39 @@
 {
- "mis_a_jour_utc": "2026-12-27T12:04:38Z",
+ "mis_a_jour_utc": "2026-12-28T14:50:17Z",
  "horizon_heures": 36,
- "requetes_restantes_ce_mois": "225",
+ "requetes_restantes_ce_mois": "215",
  "erreurs": [],
  "matchs": [
-  {
-   "competition": "Premier League",
-   "match": "Coventry City vs Chelsea",
-   "debut_utc": "2026-12-27T14:00:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Chelsea": 1.66,
-     "Coventry City": 5.23,
-     "Draw": 4.22
-    },
-    "Winamax": {
-     "Chelsea": 1.6,
-     "Coventry City": 4.6,
-     "Draw": 4.1
-    },
-    "Unibet": {
-     "Chelsea": 1.63,
-     "Coventry City": 5.0,
-     "Draw": 4.1
-    },
-    "Betclic": {
-     "Chelsea": 1.63,
-     "Coventry City": 4.9,
-     "Draw": 4.15
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Chelsea": 58.5,
-    "Coventry City": 18.6,
-    "Draw": 23.0
-   }
-  },
-  {
-   "competition": "Liga Portugal",
-   "match": "Santa Clara vs CF Estrela",
-   "debut_utc": "2026-12-27T15:30:00Z",
-   "cotes": {
-    "Unibet": {
-     "CF Estrela": 3.9,
-     "Santa Clara": 1.8,
-     "Draw": 3.3
-    },
-    "Winamax": {
-     "CF Estrela": 3.65,
-     "Santa Clara": 1.82,
-     "Draw": 3.2
-    },
-    "Betclic": {
-     "CF Estrela": 4.05,
-     "Santa Clara": 1.86,
-     "Draw": 3.4
-    },
-    "Pinnacle": {
-     "CF Estrela": 4.15,
-     "Santa Clara": 1.98,
-     "Draw": 3.5
-    }
-   },
-   "proba_pinnacle_pct": {
-    "CF Estrela": 23.4,
-    "Santa Clara": 49.0,
-    "Draw": 27.7
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Manchester United vs Nottingham Forest",
-   "debut_utc": "2026-12-27T16:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Manchester United": 2.13,
-     "Nottingham Forest": 3.51,
-     "Draw": 3.7
-    },
-    "Winamax": {
-     "Manchester United": 2.0,
-     "Nottingham Forest": 3.2,
-     "Draw": 3.55
-    },
-    "Unibet": {
-     "Manchester United": 2.0,
-     "Nottingham Forest": 3.2,
-     "Draw": 3.5
-    },
-    "Betclic": {
-     "Manchester United": 2.05,
-     "Nottingham Forest": 3.35,
-     "Draw": 3.65
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Manchester United": 45.8,
-    "Nottingham Forest": 27.8,
-    "Draw": 26.4
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Crystal Palace vs Arsenal",
-   "debut_utc": "2026-12-27T19:00:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Arsenal": 1.4,
-     "Crystal Palace": 8.57,
-     "Draw": 4.98
-    },
-    "Winamax": {
-     "Arsenal": 1.34,
-     "Crystal Palace": 7.5,
-     "Draw": 4.8
-    },
-    "Unibet": {
-     "Arsenal": 1.37,
-     "Crystal Palace": 7.5,
-     "Draw": 5.1
-    },
-    "Betclic": {
-     "Arsenal": 1.38,
-     "Crystal Palace": 7.25,
-     "Draw": 5.1
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Arsenal": 69.2,
-    "Crystal Palace": 11.3,
-    "Draw": 19.5
-   }
-  },
   {
    "competition": "Liga Portugal",
    "match": "CS Maritimo vs Braga",
    "debut_utc": "2026-12-28T18:00:00Z",
    "cotes": {
     "Winamax": {
-     "Braga": 1.56,
-     "CS Maritimo": 4.8,
-     "Draw": 3.85
+     "Braga": 1.54,
+     "CS Maritimo": 5.1,
+     "Draw": 3.95
     },
     "Unibet": {
-     "Braga": 1.55,
-     "CS Maritimo": 4.9,
-     "Draw": 3.7
+     "Braga": 1.58,
+     "CS Maritimo": 5.25,
+     "Draw": 3.9
     },
     "Betclic": {
-     "Braga": 1.59,
-     "CS Maritimo": 4.95,
-     "Draw": 3.73
+     "Braga": 1.58,
+     "CS Maritimo": 5.25,
+     "Draw": 3.9
     },
     "Pinnacle": {
-     "Braga": 1.65,
-     "CS Maritimo": 5.21,
-     "Draw": 3.94
+     "Braga": 1.62,
+     "CS Maritimo": 5.66,
+     "Draw": 4.16
     }
    },
    "proba_pinnacle_pct": {
-    "Braga": 57.6,
-    "CS Maritimo": 18.2,
-    "Draw": 24.1
+    "Braga": 59.7,
+    "CS Maritimo": 17.1,
+    "Draw": 23.2
    }
   },
   {
@@ -170,30 +42,30 @@
    "debut_utc": "2026-12-28T18:45:00Z",
    "cotes": {
     "Pinnacle": {
-     "Arouca": 3.73,
-     "Gil Vicente": 2.09,
-     "Draw": 3.31
+     "Arouca": 3.92,
+     "Gil Vicente": 2.14,
+     "Draw": 3.25
     },
     "Unibet": {
-     "Arouca": 3.5,
-     "Gil Vicente": 1.92,
-     "Draw": 3.2
+     "Arouca": 3.4,
+     "Gil Vicente": 2.05,
+     "Draw": 3.1
     },
     "Winamax": {
-     "Arouca": 3.35,
-     "Gil Vicente": 2.0,
-     "Draw": 3.25
+     "Arouca": 3.5,
+     "Gil Vicente": 2.05,
+     "Draw": 3.05
     },
     "Betclic": {
-     "Arouca": 3.5,
-     "Gil Vicente": 1.97,
-     "Draw": 3.25
+     "Arouca": 3.42,
+     "Gil Vicente": 2.13,
+     "Draw": 3.15
     }
    },
    "proba_pinnacle_pct": {
-    "Arouca": 25.6,
-    "Gil Vicente": 45.6,
-    "Draw": 28.8
+    "Arouca": 24.8,
+    "Gil Vicente": 45.4,
+    "Draw": 29.9
    }
   },
   {
@@ -202,30 +74,190 @@
    "debut_utc": "2026-12-28T20:45:00Z",
    "cotes": {
     "Winamax": {
-     "FC Porto": 1.1,
-     "Nacional": 15.0,
-     "Draw": 8.5
+     "FC Porto": 1.08,
+     "Nacional": 20.0,
+     "Draw": 11.0
     },
     "Unibet": {
-     "FC Porto": 1.07,
-     "Nacional": 17.0,
-     "Draw": 8.1
+     "FC Porto": 1.1,
+     "Nacional": 20.0,
+     "Draw": 9.5
     },
     "Betclic": {
-     "FC Porto": 1.08,
-     "Nacional": 17.5,
-     "Draw": 8.5
+     "FC Porto": 1.09,
+     "Nacional": 18.75,
+     "Draw": 8.75
     },
     "Pinnacle": {
      "FC Porto": 1.11,
-     "Nacional": 18.7,
-     "Draw": 9.9
+     "Nacional": 22.57,
+     "Draw": 11.31
     }
    },
    "proba_pinnacle_pct": {
-    "FC Porto": 85.4,
-    "Nacional": 5.1,
-    "Draw": 9.6
+    "FC Porto": 87.2,
+    "Nacional": 4.3,
+    "Draw": 8.6
+   }
+  },
+  {
+   "competition": "Liga Portugal",
+   "match": "Casa Pia vs Famalicão",
+   "debut_utc": "2026-12-29T18:45:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Casa Pia": 2.86,
+     "Famalicão": 2.54,
+     "Draw": 3.3
+    },
+    "Winamax": {
+     "Casa Pia": 2.75,
+     "Famalicão": 2.3,
+     "Draw": 3.2
+    },
+    "Betclic": {
+     "Casa Pia": 2.83,
+     "Famalicão": 2.3,
+     "Draw": 3.2
+    },
+    "Unibet": {
+     "Casa Pia": 2.75,
+     "Famalicão": 2.25,
+     "Draw": 3.1
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Casa Pia": 33.4,
+    "Famalicão": 37.6,
+    "Draw": 29.0
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Tottenham Hotspur vs Brighton and Hove Albion",
+   "debut_utc": "2026-12-29T19:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Brighton and Hove Albion": 2.55,
+     "Tottenham Hotspur": 2.88,
+     "Draw": 3.44
+    },
+    "Unibet": {
+     "Brighton and Hove Albion": 2.35,
+     "Tottenham Hotspur": 2.8,
+     "Draw": 3.4
+    },
+    "Winamax": {
+     "Brighton and Hove Albion": 2.35,
+     "Tottenham Hotspur": 2.7,
+     "Draw": 3.2
+    },
+    "Betclic": {
+     "Brighton and Hove Albion": 2.37,
+     "Tottenham Hotspur": 2.78,
+     "Draw": 3.35
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brighton and Hove Albion": 38.1,
+    "Tottenham Hotspur": 33.7,
+    "Draw": 28.2
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Hull City vs Leeds United",
+   "debut_utc": "2026-12-29T19:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Hull City": 4.54,
+     "Leeds United": 1.87,
+     "Draw": 3.6
+    },
+    "Unibet": {
+     "Hull City": 4.1,
+     "Leeds United": 1.8,
+     "Draw": 3.4
+    },
+    "Winamax": {
+     "Hull City": 4.1,
+     "Leeds United": 1.8,
+     "Draw": 3.5
+    },
+    "Betclic": {
+     "Hull City": 4.2,
+     "Leeds United": 1.81,
+     "Draw": 3.45
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Hull City": 21.3,
+    "Leeds United": 51.8,
+    "Draw": 26.9
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Everton vs Manchester City",
+   "debut_utc": "2026-12-29T20:15:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Everton": 5.18,
+     "Manchester City": 1.63,
+     "Draw": 4.36
+    },
+    "Unibet": {
+     "Everton": 4.9,
+     "Manchester City": 1.6,
+     "Draw": 4.0
+    },
+    "Winamax": {
+     "Everton": 4.6,
+     "Manchester City": 1.56,
+     "Draw": 4.2
+    },
+    "Betclic": {
+     "Everton": 4.9,
+     "Manchester City": 1.57,
+     "Draw": 4.2
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Everton": 18.6,
+    "Manchester City": 59.2,
+    "Draw": 22.1
+   }
+  },
+  {
+   "competition": "Liga Portugal",
+   "match": "Benfica vs Sporting Lisbon",
+   "debut_utc": "2026-12-29T20:45:00Z",
+   "cotes": {
+    "Winamax": {
+     "Benfica": 1.62,
+     "Sporting Lisbon": 3.95,
+     "Draw": 4.0
+    },
+    "Unibet": {
+     "Benfica": 1.6,
+     "Sporting Lisbon": 4.1,
+     "Draw": 3.9
+    },
+    "Betclic": {
+     "Benfica": 1.62,
+     "Sporting Lisbon": 4.25,
+     "Draw": 4.05
+    },
+    "Pinnacle": {
+     "Benfica": 1.71,
+     "Sporting Lisbon": 4.57,
+     "Draw": 4.03
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Benfica": 55.6,
+    "Sporting Lisbon": 20.8,
+    "Draw": 23.6
    }
   }
  ]

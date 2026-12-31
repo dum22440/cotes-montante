@@ -1,263 +1,39 @@
 {
- "mis_a_jour_utc": "2026-12-30T13:09:26Z",
+ "mis_a_jour_utc": "2026-12-31T13:28:40Z",
  "horizon_heures": 36,
- "requetes_restantes_ce_mois": "195",
+ "requetes_restantes_ce_mois": "185",
  "erreurs": [],
  "matchs": [
   {
    "competition": "Premier League",
-   "match": "Fulham vs Arsenal",
-   "debut_utc": "2026-12-30T19:30:00Z",
+   "match": "Leeds United vs Everton",
+   "debut_utc": "2027-01-01T20:00:00Z",
    "cotes": {
     "Pinnacle": {
-     "Arsenal": 1.54,
-     "Fulham": 6.88,
-     "Draw": 4.2
-    },
-    "Unibet": {
-     "Arsenal": 1.52,
-     "Fulham": 6.4,
-     "Draw": 4.15
+     "Everton": 4.74,
+     "Leeds United": 1.83,
+     "Draw": 3.64
     },
     "Winamax": {
-     "Arsenal": 1.5,
-     "Fulham": 6.0,
-     "Draw": 4.0
-    },
-    "Betclic": {
-     "Arsenal": 1.52,
-     "Fulham": 6.4,
-     "Draw": 4.15
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Arsenal": 62.9,
-    "Fulham": 14.1,
-    "Draw": 23.1
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Crystal Palace vs Bournemouth",
-   "debut_utc": "2026-12-30T19:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Bournemouth": 2.08,
-     "Crystal Palace": 3.7,
-     "Draw": 3.65
-    },
-    "Unibet": {
-     "Bournemouth": 1.97,
-     "Crystal Palace": 3.4,
-     "Draw": 3.4
-    },
-    "Winamax": {
-     "Bournemouth": 1.94,
-     "Crystal Palace": 3.3,
+     "Everton": 4.3,
+     "Leeds United": 1.78,
      "Draw": 3.6
     },
-    "Betclic": {
-     "Bournemouth": 2.0,
-     "Crystal Palace": 3.58,
-     "Draw": 3.55
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Bournemouth": 46.9,
-    "Crystal Palace": 26.4,
-    "Draw": 26.7
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Coventry City vs Brentford",
-   "debut_utc": "2026-12-30T19:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Brentford": 1.75,
-     "Coventry City": 4.62,
-     "Draw": 4.12
-    },
     "Unibet": {
-     "Brentford": 1.67,
-     "Coventry City": 4.1,
-     "Draw": 3.9
-    },
-    "Winamax": {
-     "Brentford": 1.66,
-     "Coventry City": 3.95,
-     "Draw": 4.0
+     "Everton": 4.4,
+     "Leeds United": 1.78,
+     "Draw": 3.5
     },
     "Betclic": {
-     "Brentford": 1.7,
-     "Coventry City": 4.25,
-     "Draw": 4.1
+     "Everton": 4.45,
+     "Leeds United": 1.76,
+     "Draw": 3.5
     }
    },
    "proba_pinnacle_pct": {
-    "Brentford": 55.4,
-    "Coventry City": 21.0,
-    "Draw": 23.6
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Manchester United vs Sunderland",
-   "debut_utc": "2026-12-30T19:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Manchester United": 1.57,
-     "Sunderland": 5.84,
-     "Draw": 4.49
-    },
-    "Unibet": {
-     "Manchester United": 1.5,
-     "Sunderland": 5.4,
-     "Draw": 4.0
-    },
-    "Winamax": {
-     "Manchester United": 1.52,
-     "Sunderland": 5.2,
-     "Draw": 4.2
-    },
-    "Betclic": {
-     "Manchester United": 1.52,
-     "Sunderland": 5.75,
-     "Draw": 4.35
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Manchester United": 61.8,
-    "Sunderland": 16.6,
-    "Draw": 21.6
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Newcastle United vs Nottingham Forest",
-   "debut_utc": "2026-12-30T19:30:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Newcastle United": 2.04,
-     "Nottingham Forest": 3.85,
-     "Draw": 3.63
-    },
-    "Unibet": {
-     "Newcastle United": 1.9,
-     "Nottingham Forest": 3.5,
-     "Draw": 3.4
-    },
-    "Winamax": {
-     "Newcastle United": 1.92,
-     "Nottingham Forest": 3.4,
-     "Draw": 3.55
-    },
-    "Betclic": {
-     "Newcastle United": 1.96,
-     "Nottingham Forest": 3.7,
-     "Draw": 3.6
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Newcastle United": 47.8,
-    "Nottingham Forest": 25.3,
-    "Draw": 26.9
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Aston Villa vs Liverpool",
-   "debut_utc": "2026-12-30T20:15:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Aston Villa": 2.54,
-     "Liverpool": 2.72,
-     "Draw": 3.8
-    },
-    "Unibet": {
-     "Aston Villa": 2.4,
-     "Liverpool": 2.65,
-     "Draw": 3.8
-    },
-    "Winamax": {
-     "Aston Villa": 2.35,
-     "Liverpool": 2.35,
-     "Draw": 3.85
-    },
-    "Betclic": {
-     "Aston Villa": 2.43,
-     "Liverpool": 2.55,
-     "Draw": 3.9
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Aston Villa": 38.4,
-    "Liverpool": 35.9,
-    "Draw": 25.7
-   }
-  },
-  {
-   "competition": "Premier League",
-   "match": "Ipswich Town vs Chelsea",
-   "debut_utc": "2026-12-30T20:15:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Chelsea": 1.72,
-     "Ipswich Town": 5.02,
-     "Draw": 4.0
-    },
-    "Unibet": {
-     "Chelsea": 1.63,
-     "Ipswich Town": 4.6,
-     "Draw": 3.7
-    },
-    "Winamax": {
-     "Chelsea": 1.62,
-     "Ipswich Town": 4.6,
-     "Draw": 3.95
-    },
-    "Betclic": {
-     "Chelsea": 1.65,
-     "Ipswich Town": 4.95,
-     "Draw": 3.98
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Chelsea": 56.4,
-    "Ipswich Town": 19.3,
-    "Draw": 24.3
-   }
-  },
-  {
-   "competition": "Liga Portugal",
-   "match": "Estoril vs Alverca",
-   "debut_utc": "2026-12-30T20:15:00Z",
-   "cotes": {
-    "Pinnacle": {
-     "Alverca": 2.67,
-     "Estoril": 2.76,
-     "Draw": 3.41
-    },
-    "Winamax": {
-     "Alverca": 2.45,
-     "Estoril": 2.45,
-     "Draw": 3.25
-    },
-    "Unibet": {
-     "Alverca": 2.4,
-     "Estoril": 2.5,
-     "Draw": 3.2
-    },
-    "Betclic": {
-     "Alverca": 2.55,
-     "Estoril": 2.6,
-     "Draw": 3.32
-    }
-   },
-   "proba_pinnacle_pct": {
-    "Alverca": 36.4,
-    "Estoril": 35.2,
-    "Draw": 28.5
+    "Everton": 20.4,
+    "Leeds United": 52.9,
+    "Draw": 26.6
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
- "mis_a_jour_utc": "2026-12-31T13:28:40Z",
+ "mis_a_jour_utc": "2027-01-01T13:57:14Z",
  "horizon_heures": 36,
- "requetes_restantes_ce_mois": "185",
+ "requetes_restantes_ce_mois": "490",
  "erreurs": [],
  "matchs": [
   {
@@ -10,30 +10,729 @@
    "debut_utc": "2027-01-01T20:00:00Z",
    "cotes": {
     "Pinnacle": {
-     "Everton": 4.74,
-     "Leeds United": 1.83,
-     "Draw": 3.64
+     "Everton": 4.73,
+     "Leeds United": 1.87,
+     "Draw": 3.57
     },
     "Winamax": {
      "Everton": 4.3,
-     "Leeds United": 1.78,
-     "Draw": 3.6
+     "Leeds United": 1.8,
+     "Draw": 3.5
     },
     "Unibet": {
-     "Everton": 4.4,
-     "Leeds United": 1.78,
-     "Draw": 3.5
+     "Everton": 4.6,
+     "Leeds United": 1.83,
+     "Draw": 3.4
     },
     "Betclic": {
-     "Everton": 4.45,
-     "Leeds United": 1.76,
-     "Draw": 3.5
+     "Everton": 4.5,
+     "Leeds United": 1.83,
+     "Draw": 3.45
     }
    },
    "proba_pinnacle_pct": {
-    "Everton": 20.4,
-    "Leeds United": 52.9,
-    "Draw": 26.6
+    "Everton": 20.6,
+    "Leeds United": 52.1,
+    "Draw": 27.3
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "Cagliari vs Genoa",
+   "debut_utc": "2027-01-02T11:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Cagliari": 2.75,
+     "Genoa": 2.96,
+     "Draw": 3.04
+    },
+    "Winamax": {
+     "Cagliari": 2.6,
+     "Genoa": 2.75,
+     "Draw": 3.0
+    },
+    "Betclic": {
+     "Cagliari": 2.58,
+     "Genoa": 2.8,
+     "Draw": 2.97
+    },
+    "Unibet": {
+     "Cagliari": 2.55,
+     "Genoa": 2.8,
+     "Draw": 2.95
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Cagliari": 35.3,
+    "Genoa": 32.8,
+    "Draw": 31.9
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Brighton and Hove Albion vs Manchester United",
+   "debut_utc": "2027-01-02T12:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Brighton and Hove Albion": 1.83,
+     "Manchester United": 4.05,
+     "Draw": 4.16
+    },
+    "Winamax": {
+     "Brighton and Hove Albion": 1.76,
+     "Manchester United": 3.55,
+     "Draw": 4.0
+    },
+    "Unibet": {
+     "Brighton and Hove Albion": 1.78,
+     "Manchester United": 3.9,
+     "Draw": 3.9
+    },
+    "Betclic": {
+     "Brighton and Hove Albion": 1.77,
+     "Manchester United": 3.83,
+     "Draw": 3.93
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brighton and Hove Albion": 52.9,
+    "Manchester United": 23.9,
+    "Draw": 23.3
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Rayo Vallecano vs Atlético Madrid",
+   "debut_utc": "2027-01-02T13:00:00Z",
+   "cotes": {
+    "Winamax": {
+     "Atlético Madrid": 1.64,
+     "Rayo Vallecano": 4.5,
+     "Draw": 3.95
+    },
+    "Betclic": {
+     "Atlético Madrid": 1.64,
+     "Rayo Vallecano": 4.6,
+     "Draw": 3.93
+    },
+    "Pinnacle": {
+     "Atlético Madrid": 1.7,
+     "Rayo Vallecano": 4.99,
+     "Draw": 4.1
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Atlético Madrid": 57.0,
+    "Rayo Vallecano": 19.4,
+    "Draw": 23.6
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "Fiorentina vs Lazio",
+   "debut_utc": "2027-01-02T14:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Fiorentina": 3.45,
+     "Lazio": 2.05,
+     "Draw": 3.96
+    },
+    "Winamax": {
+     "Fiorentina": 3.1,
+     "Lazio": 1.96,
+     "Draw": 3.85
+    },
+    "Betclic": {
+     "Fiorentina": 3.33,
+     "Lazio": 1.95,
+     "Draw": 3.75
+    },
+    "Unibet": {
+     "Fiorentina": 3.3,
+     "Lazio": 1.94,
+     "Draw": 3.7
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Fiorentina": 28.1,
+    "Lazio": 47.4,
+    "Draw": 24.5
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "Torino vs Venezia",
+   "debut_utc": "2027-01-02T14:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Torino": 2.3,
+     "Venezia": 3.44,
+     "Draw": 3.27
+    },
+    "Winamax": {
+     "Torino": 2.2,
+     "Venezia": 3.15,
+     "Draw": 3.25
+    },
+    "Betclic": {
+     "Torino": 2.22,
+     "Venezia": 3.15,
+     "Draw": 3.22
+    },
+    "Unibet": {
+     "Torino": 2.2,
+     "Venezia": 3.1,
+     "Draw": 3.2
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Torino": 42.2,
+    "Venezia": 28.2,
+    "Draw": 29.7
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Arsenal vs Ipswich Town",
+   "debut_utc": "2027-01-02T15:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Arsenal": 1.18,
+     "Ipswich Town": 15.31,
+     "Draw": 7.95
+    },
+    "Winamax": {
+     "Arsenal": 1.15,
+     "Ipswich Town": 14.0,
+     "Draw": 8.0
+    },
+    "Unibet": {
+     "Arsenal": 1.15,
+     "Ipswich Town": 14.0,
+     "Draw": 8.0
+    },
+    "Betclic": {
+     "Arsenal": 1.13,
+     "Ipswich Town": 15.75,
+     "Draw": 7.75
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Arsenal": 81.6,
+    "Ipswich Town": 6.3,
+    "Draw": 12.1
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Brentford vs Crystal Palace",
+   "debut_utc": "2027-01-02T15:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Brentford": 1.62,
+     "Crystal Palace": 5.38,
+     "Draw": 4.36
+    },
+    "Winamax": {
+     "Brentford": 1.56,
+     "Crystal Palace": 4.7,
+     "Draw": 4.3
+    },
+    "Unibet": {
+     "Brentford": 1.54,
+     "Crystal Palace": 5.0,
+     "Draw": 4.2
+    },
+    "Betclic": {
+     "Brentford": 1.54,
+     "Crystal Palace": 5.1,
+     "Draw": 4.3
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brentford": 59.8,
+    "Crystal Palace": 18.0,
+    "Draw": 22.2
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Liverpool vs Coventry City",
+   "debut_utc": "2027-01-02T15:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Coventry City": 10.84,
+     "Liverpool": 1.25,
+     "Draw": 6.81
+    },
+    "Winamax": {
+     "Coventry City": 9.0,
+     "Liverpool": 1.22,
+     "Draw": 6.75
+    },
+    "Unibet": {
+     "Coventry City": 10.0,
+     "Liverpool": 1.22,
+     "Draw": 6.5
+    },
+    "Betclic": {
+     "Coventry City": 10.0,
+     "Liverpool": 1.2,
+     "Draw": 6.75
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Coventry City": 8.9,
+    "Liverpool": 77.0,
+    "Draw": 14.1
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Nottingham Forest vs Fulham",
+   "debut_utc": "2027-01-02T15:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Fulham": 4.46,
+     "Nottingham Forest": 1.88,
+     "Draw": 3.62
+    },
+    "Winamax": {
+     "Fulham": 3.9,
+     "Nottingham Forest": 1.84,
+     "Draw": 3.65
+    },
+    "Unibet": {
+     "Fulham": 4.0,
+     "Nottingham Forest": 1.83,
+     "Draw": 3.4
+    },
+    "Betclic": {
+     "Fulham": 4.05,
+     "Nottingham Forest": 1.84,
+     "Draw": 3.47
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Fulham": 21.7,
+    "Nottingham Forest": 51.5,
+    "Draw": 26.8
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Sunderland vs Hull City",
+   "debut_utc": "2027-01-02T15:00:00Z",
+   "cotes": {
+    "Unibet": {
+     "Hull City": 3.8,
+     "Sunderland": 1.97,
+     "Draw": 3.2
+    },
+    "Winamax": {
+     "Hull City": 3.8,
+     "Sunderland": 1.96,
+     "Draw": 3.35
+    },
+    "Betclic": {
+     "Hull City": 3.83,
+     "Sunderland": 1.96,
+     "Draw": 3.23
+    },
+    "Pinnacle": {
+     "Hull City": 4.14,
+     "Sunderland": 2.06,
+     "Draw": 3.27
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Hull City": 23.4,
+    "Sunderland": 47.0,
+    "Draw": 29.6
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Levante vs Valencia",
+   "debut_utc": "2027-01-02T15:15:00Z",
+   "cotes": {
+    "Winamax": {
+     "Levante": 2.55,
+     "Valencia": 2.55,
+     "Draw": 3.25
+    },
+    "Unibet": {
+     "Levante": 2.5,
+     "Valencia": 2.65,
+     "Draw": 3.2
+    },
+    "Betclic": {
+     "Levante": 2.55,
+     "Valencia": 2.65,
+     "Draw": 3.23
+    },
+    "Pinnacle": {
+     "Levante": 2.72,
+     "Valencia": 2.8,
+     "Draw": 3.28
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Levante": 35.7,
+    "Valencia": 34.7,
+    "Draw": 29.6
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "Brest vs Marseille",
+   "debut_utc": "2027-01-02T16:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Brest": 2.79,
+     "Marseille": 2.5,
+     "Draw": 3.67
+    },
+    "Unibet": {
+     "Brest": 2.6,
+     "Marseille": 2.45,
+     "Draw": 3.5
+    },
+    "Winamax": {
+     "Brest": 2.6,
+     "Marseille": 2.35,
+     "Draw": 3.65
+    },
+    "Betclic": {
+     "Brest": 2.68,
+     "Marseille": 2.35,
+     "Draw": 3.53
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Brest": 34.8,
+    "Marseille": 38.8,
+    "Draw": 26.4
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "AS Roma vs Frosinone",
+   "debut_utc": "2027-01-02T17:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "AS Roma": 1.47,
+     "Frosinone": 5.65,
+     "Draw": 5.58
+    },
+    "Winamax": {
+     "AS Roma": 1.41,
+     "Frosinone": 4.7,
+     "Draw": 5.5
+    },
+    "Betclic": {
+     "AS Roma": 1.43,
+     "Frosinone": 5.25,
+     "Draw": 5.25
+    },
+    "Unibet": {
+     "AS Roma": 1.4,
+     "Frosinone": 5.3,
+     "Draw": 5.4
+    }
+   },
+   "proba_pinnacle_pct": {
+    "AS Roma": 65.6,
+    "Frosinone": 17.1,
+    "Draw": 17.3
+   }
+  },
+  {
+   "competition": "Premier League",
+   "match": "Bournemouth vs Aston Villa",
+   "debut_utc": "2027-01-02T17:30:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Aston Villa": 3.17,
+     "Bournemouth": 2.25,
+     "Draw": 3.71
+    },
+    "Winamax": {
+     "Aston Villa": 2.75,
+     "Bournemouth": 2.15,
+     "Draw": 3.7
+    },
+    "Unibet": {
+     "Aston Villa": 2.75,
+     "Bournemouth": 2.25,
+     "Draw": 3.6
+    },
+    "Betclic": {
+     "Aston Villa": 2.9,
+     "Bournemouth": 2.17,
+     "Draw": 3.65
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Aston Villa": 30.6,
+    "Bournemouth": 43.2,
+    "Draw": 26.2
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Real Sociedad vs CA Osasuna",
+   "debut_utc": "2027-01-02T17:30:00Z",
+   "cotes": {
+    "Winamax": {
+     "CA Osasuna": 4.3,
+     "Real Sociedad": 1.6,
+     "Draw": 4.3
+    },
+    "Unibet": {
+     "CA Osasuna": 4.5,
+     "Real Sociedad": 1.61,
+     "Draw": 4.1
+    },
+    "Betclic": {
+     "CA Osasuna": 4.5,
+     "Real Sociedad": 1.62,
+     "Draw": 4.1
+    },
+    "Pinnacle": {
+     "CA Osasuna": 4.84,
+     "Real Sociedad": 1.68,
+     "Draw": 4.3
+    }
+   },
+   "proba_pinnacle_pct": {
+    "CA Osasuna": 20.0,
+    "Real Sociedad": 57.5,
+    "Draw": 22.5
+   }
+  },
+  {
+   "competition": "Serie A",
+   "match": "Monza vs AC Milan",
+   "debut_utc": "2027-01-02T19:45:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "AC Milan": 1.85,
+     "Monza": 4.35,
+     "Draw": 3.84
+    },
+    "Winamax": {
+     "AC Milan": 1.78,
+     "Monza": 3.95,
+     "Draw": 3.75
+    },
+    "Betclic": {
+     "AC Milan": 1.77,
+     "Monza": 4.15,
+     "Draw": 3.65
+    },
+    "Unibet": {
+     "AC Milan": 1.78,
+     "Monza": 4.2,
+     "Draw": 3.6
+    }
+   },
+   "proba_pinnacle_pct": {
+    "AC Milan": 52.4,
+    "Monza": 22.3,
+    "Draw": 25.3
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "AS Monaco vs Nice",
+   "debut_utc": "2027-01-02T20:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "AS Monaco": 1.95,
+     "Nice": 3.86,
+     "Draw": 3.82
+    },
+    "Unibet": {
+     "AS Monaco": 1.9,
+     "Nice": 3.6,
+     "Draw": 3.7
+    },
+    "Winamax": {
+     "AS Monaco": 1.88,
+     "Nice": 3.55,
+     "Draw": 3.7
+    },
+    "Betclic": {
+     "AS Monaco": 1.9,
+     "Nice": 3.58,
+     "Draw": 3.68
+    }
+   },
+   "proba_pinnacle_pct": {
+    "AS Monaco": 49.6,
+    "Nice": 25.1,
+    "Draw": 25.3
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "Toulouse vs Angers",
+   "debut_utc": "2027-01-02T20:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Angers": 6.44,
+     "Toulouse": 1.51,
+     "Draw": 4.65
+    },
+    "Unibet": {
+     "Angers": 5.8,
+     "Toulouse": 1.44,
+     "Draw": 4.5
+    },
+    "Winamax": {
+     "Angers": 5.8,
+     "Toulouse": 1.47,
+     "Draw": 4.7
+    },
+    "Betclic": {
+     "Angers": 6.0,
+     "Toulouse": 1.44,
+     "Draw": 4.55
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Angers": 15.0,
+    "Toulouse": 64.1,
+    "Draw": 20.8
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "Lorient vs Auxerre",
+   "debut_utc": "2027-01-02T20:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Auxerre": 5.87,
+     "Lorient": 1.63,
+     "Draw": 3.99
+    },
+    "Unibet": {
+     "Auxerre": 5.6,
+     "Lorient": 1.55,
+     "Draw": 3.8
+    },
+    "Winamax": {
+     "Auxerre": 5.6,
+     "Lorient": 1.58,
+     "Draw": 4.0
+    },
+    "Betclic": {
+     "Auxerre": 5.75,
+     "Lorient": 1.55,
+     "Draw": 3.83
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Auxerre": 16.5,
+    "Lorient": 59.3,
+    "Draw": 24.2
+   }
+  },
+  {
+   "competition": "Ligue 1",
+   "match": "Troyes vs Rennes",
+   "debut_utc": "2027-01-02T20:00:00Z",
+   "cotes": {
+    "Pinnacle": {
+     "Rennes": 2.0,
+     "Troyes": 3.6,
+     "Draw": 3.94
+    },
+    "Unibet": {
+     "Rennes": 1.93,
+     "Troyes": 3.4,
+     "Draw": 3.6
+    },
+    "Winamax": {
+     "Rennes": 1.9,
+     "Troyes": 3.3,
+     "Draw": 3.85
+    },
+    "Betclic": {
+     "Rennes": 1.93,
+     "Troyes": 3.43,
+     "Draw": 3.7
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Rennes": 48.5,
+    "Troyes": 26.9,
+    "Draw": 24.6
+   }
+  },
+  {
+   "competition": "LaLiga",
+   "match": "Espanyol vs Barcelona",
+   "debut_utc": "2027-01-02T20:00:00Z",
+   "cotes": {
+    "Winamax": {
+     "Barcelona": 1.15,
+     "Espanyol": 12.5,
+     "Draw": 8.0
+    },
+    "Unibet": {
+     "Barcelona": 1.15,
+     "Espanyol": 13.0,
+     "Draw": 7.9
+    },
+    "Betclic": {
+     "Barcelona": 1.15,
+     "Espanyol": 12.5,
+     "Draw": 7.75
+    },
+    "Pinnacle": {
+     "Barcelona": 1.17,
+     "Espanyol": 15.68,
+     "Draw": 8.27
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Barcelona": 82.2,
+    "Espanyol": 6.1,
+    "Draw": 11.6
+   }
+  },
+  {
+   "competition": "Liga Portugal",
+   "match": "Sporting Lisbon vs Santa Clara",
+   "debut_utc": "2027-01-02T20:30:00Z",
+   "cotes": {
+    "Unibet": {
+     "Santa Clara": 7.4,
+     "Sporting Lisbon": 1.29,
+     "Draw": 4.6
+    },
+    "Betclic": {
+     "Santa Clara": 7.75,
+     "Sporting Lisbon": 1.31,
+     "Draw": 4.85
+    },
+    "Winamax": {
+     "Santa Clara": 7.0,
+     "Sporting Lisbon": 1.32,
+     "Draw": 4.9
+    },
+    "Pinnacle": {
+     "Santa Clara": 8.7,
+     "Sporting Lisbon": 1.33,
+     "Draw": 5.28
+    }
+   },
+   "proba_pinnacle_pct": {
+    "Santa Clara": 10.9,
+    "Sporting Lisbon": 71.2,
+    "Draw": 17.9
    }
   }
  ]
